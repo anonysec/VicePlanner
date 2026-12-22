@@ -1,0 +1,522 @@
+[
+ {
+  "id": 1,
+  "name": "Mahi Nipper .38"
+ },
+ {
+  "id": 2,
+  "name": "Low Point Nipper .38"
+ },
+ {
+  "id": 3,
+  "name": "Assassin Nipper .38"
+ },
+ {
+  "id": 4,
+  "name": "Turnt Nipper .38"
+ },
+ {
+  "id": 5,
+  "name": "Zodiac Nipper .38"
+ },
+ {
+  "id": 6,
+  "name": "Gil’s Kalinga .50"
+ },
+ {
+  "id": 7,
+  "name": "Convict Kalinga .50"
+ },
+ {
+  "id": 8,
+  "name": "Black Eagle Import Kalinga .50"
+ },
+ {
+  "id": 9,
+  "name": "Sand Storm ES9"
+ },
+ {
+  "id": 10,
+  "name": "The Guardian ES18"
+ },
+ {
+  "id": 11,
+  "name": "Quarter Mile ES9"
+ },
+ {
+  "id": 12,
+  "name": "NITE Raptor K17"
+ },
+ {
+  "id": 13,
+  "name": "Stoner K17 MCD"
+ },
+ {
+  "id": 14,
+  "name": "Dumpster K17 MCD"
+ },
+ {
+  "id": 15,
+  "name": "EJ’s K17"
+ },
+ {
+  "id": 16,
+  "name": "PTT Youngin$ K17"
+ },
+ {
+  "id": 17,
+  "name": "San4San K17"
+ },
+ {
+  "id": 18,
+  "name": "DWNPLY’S K17"
+ },
+ {
+  "id": 19,
+  "name": "The Silver 1922"
+ },
+ {
+  "id": 20,
+  "name": "Raul’s 1922"
+ },
+ {
+  "id": 21,
+  "name": "Russo’s 1922"
+ },
+ {
+  "id": 22,
+  "name": "Deadringer 1922"
+ },
+ {
+  "id": 23,
+  "name": "Money Bag 1922"
+ },
+ {
+  "id": 24,
+  "name": "Martha’s 1922"
+ },
+ {
+  "id": 25,
+  "name": "Brainwasher 1922"
+ },
+ {
+  "id": 26,
+  "name": "Brian’s 1922"
+ },
+ {
+  "id": 27,
+  "name": "Monty’s 1922"
+ },
+ {
+  "id": 28,
+  "name": "Rogue Alpha DRX"
+ },
+ {
+  "id": 29,
+  "name": "The Patriarch DRX"
+ },
+ {
+  "id": 30,
+  "name": "Jack Sheepe H&L .38"
+ },
+ {
+  "id": 31,
+  "name": "Donnie’s H&L .38"
+ },
+ {
+  "id": 32,
+  "name": "Lyle’s H&L .38"
+ },
+ {
+  "id": 33,
+  "name": "Ride Free H&L .38"
+ },
+ {
+  "id": 34,
+  "name": "Cargo H&L .38"
+ },
+ {
+  "id": 35,
+  "name": "Iron & Oak WCR1"
+ },
+ {
+  "id": 36,
+  "name": "Swamp Bait Akulus"
+ },
+ {
+  "id": 37,
+  "name": "Kingfishers Akulus"
+ },
+ {
+  "id": 38,
+  "name": "Honky Tonk Mustang .357"
+ },
+ {
+  "id": 39,
+  "name": "Couch Potato Mustang .357"
+ },
+ {
+  "id": 40,
+  "name": "Dazzler DW-9"
+ },
+ {
+  "id": 41,
+  "name": "Furry DW-9"
+ },
+ {
+  "id": 42,
+  "name": "Crabshack VF5"
+ },
+ {
+  "id": 43,
+  "name": "Midlife Crisis VF5"
+ },
+ {
+  "id": 44,
+  "name": "Scrapper VF5C"
+ },
+ {
+  "id": 45,
+  "name": "Guardia Brothers VF5"
+ },
+ {
+  "id": 46,
+  "name": "Sprangled Vatra"
+ },
+ {
+  "id": 47,
+  "name": "Double Cross Vatra"
+ },
+ {
+  "id": 48,
+  "name": "Chronic Vatra"
+ },
+ {
+  "id": 49,
+  "name": "Kolt & Associates Vatra"
+ },
+ {
+  "id": 50,
+  "name": "Neon Sunset Type 9"
+ },
+ {
+  "id": 51,
+  "name": "Marabunta Grande Type 9"
+ },
+ {
+  "id": 52,
+  "name": "Conspiracist Type 9"
+ },
+ {
+  "id": 53,
+  "name": "Moneymaker W-10"
+ },
+ {
+  "id": 54,
+  "name": "Roxy’s W-10"
+ },
+ {
+  "id": 55,
+  "name": "Bae-Luxe’s W-10"
+ },
+ {
+  "id": 56,
+  "name": "Tyrone’s W-10"
+ },
+ {
+  "id": 57,
+  "name": "Little Friend W-10"
+ },
+ {
+  "id": 58,
+  "name": "Chromium W-10"
+ },
+ {
+  "id": 59,
+  "name": "Pocketblast DSG"
+ },
+ {
+  "id": 60,
+  "name": "Final Chapter KVGA-12"
+ },
+ {
+  "id": 61,
+  "name": "Unpacked Comshot 12"
+ },
+ {
+  "id": 62,
+  "name": "Hellspawn Comshot 12"
+ },
+ {
+  "id": 63,
+  "name": "Woodhatch Longshot"
+ },
+ {
+  "id": 64,
+  "name": "Final Chapter Shortstraw"
+ },
+ {
+  "id": 65,
+  "name": "Watcher Pro Moreland 850"
+ },
+ {
+  "id": 66,
+  "name": "Basher Gorse 425"
+ },
+ {
+  "id": 67,
+  "name": "Gutterball Moreland 850"
+ },
+ {
+  "id": 68,
+  "name": "CPD Moreland 850"
+ },
+ {
+  "id": 69,
+  "name": "Smuggler Gorse 425"
+ },
+ {
+  "id": 70,
+  "name": "San4San Gorse 425"
+ },
+ {
+  "id": 71,
+  "name": "Bruiser Super400"
+ },
+ {
+  "id": 72,
+  "name": "Hostile Super400"
+ },
+ {
+  "id": 73,
+  "name": "Darknite Drifter"
+ },
+ {
+  "id": 74,
+  "name": "Backdoor Hobo"
+ },
+ {
+  "id": 75,
+  "name": "Dirty Drifter"
+ },
+ {
+  "id": 76,
+  "name": "Marabunta Grande Hobo"
+ },
+ {
+  "id": 77,
+  "name": "Nitepower AZ1200"
+ },
+ {
+  "id": 78,
+  "name": "Throttler Verro"
+ },
+ {
+  "id": 79,
+  "name": "Nightmare KZ-59"
+ },
+ {
+  "id": 80,
+  "name": "Little Cuba Hind"
+ },
+ {
+  "id": 81,
+  "name": "Drug Mule KZ-59"
+ },
+ {
+  "id": 82,
+  "name": "Marabunta Grande KZ-59"
+ },
+ {
+  "id": 83,
+  "name": "San4San KZ-59"
+ },
+ {
+  "id": 84,
+  "name": "Pete’s KZ-59"
+ },
+ {
+  "id": 85,
+  "name": "Guardia Brothers FRA"
+ },
+ {
+  "id": 86,
+  "name": "La Polilla Negra KZ-59"
+ },
+ {
+  "id": 87,
+  "name": "Vice City Heathen"
+ },
+ {
+  "id": 88,
+  "name": "Kingpin Heathen"
+ },
+ {
+  "id": 89,
+  "name": "Star Sprangled 556"
+ },
+ {
+  "id": 90,
+  "name": "Raul’s CQB 556"
+ },
+ {
+  "id": 91,
+  "name": "Raul’s Heist 556"
+ },
+ {
+  "id": 92,
+  "name": "Cockroach Xtreme 556"
+ },
+ {
+  "id": 93,
+  "name": "Cold War 556"
+ },
+ {
+  "id": 94,
+  "name": "Clunker 556"
+ },
+ {
+  "id": 95,
+  "name": "Kolt & Associates 556"
+ },
+ {
+  "id": 96,
+  "name": "GRX 556"
+ },
+ {
+  "id": 97,
+  "name": "La Polilla Negra VF-G1"
+ },
+ {
+  "id": 98,
+  "name": "Francisco’s LMG 6"
+ },
+ {
+  "id": 99,
+  "name": "Mercenary LMG 6"
+ },
+ {
+  "id": 100,
+  "name": "Fincredible Laird 350"
+ },
+ {
+  "id": 101,
+  "name": "Mister Mangrove Laird 350"
+ },
+ {
+  "id": 102,
+  "name": "Twin’s Laird 350"
+ },
+ {
+  "id": 103,
+  "name": "Hunter’s Laird 350"
+ },
+ {
+  "id": 104,
+  "name": "Kingfishers Laird 350"
+ },
+ {
+  "id": 105,
+  "name": "Firebreak SM-69"
+ },
+ {
+  "id": 106,
+  "name": "IAA SMS-01"
+ },
+ {
+  "id": 107,
+  "name": "Gun Nut SMS-01"
+ },
+ {
+  "id": 108,
+  "name": "Cruel Huntsman’s SM-69"
+ },
+ {
+  "id": 109,
+  "name": "FIB SM-69"
+ },
+ {
+  "id": 110,
+  "name": "Killtelligence SM-69"
+ },
+ {
+  "id": 111,
+  "name": "Internal Affairs FF-SR"
+ },
+ {
+  "id": 112,
+  "name": "Island Poacher FF-50"
+ },
+ {
+  "id": 113,
+  "name": "Mossy Mediator"
+ },
+ {
+  "id": 114,
+  "name": "Black Eagle Import M306 TMR"
+ },
+ {
+  "id": 115,
+  "name": "Redneck W-22"
+ },
+ {
+  "id": 116,
+  "name": "Kingfishers W-22"
+ },
+ {
+  "id": 117,
+  "name": "Shack Attack W-14"
+ },
+ {
+  "id": 118,
+  "name": "Copperheads W-14"
+ },
+ {
+  "id": 119,
+  "name": "Buntosaurus Bat"
+ },
+ {
+  "id": 120,
+  "name": "Bae-Luxe’s Bat"
+ },
+ {
+  "id": 121,
+  "name": "Candy Suxxx Bat"
+ },
+ {
+  "id": 122,
+  "name": "Soldier’s Combat Knife"
+ },
+ {
+  "id": 123,
+  "name": "Explorer’s Knife"
+ },
+ {
+  "id": 124,
+  "name": "Shark Knife"
+ },
+ {
+  "id": 125,
+  "name": "Donnie’s Knife"
+ },
+ {
+  "id": 126,
+  "name": "Cursed Knife"
+ },
+ {
+  "id": 127,
+  "name": "Tallaloko Knife"
+ },
+ {
+  "id": 128,
+  "name": "Duval Signature ES9"
+ },
+ {
+  "id": 129,
+  "name": "Caminos Signature K17"
+ },
+ {
+  "id": 130,
+  "name": "Eris Fresh DSG"
+ }
+]

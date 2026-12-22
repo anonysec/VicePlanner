@@ -1,0 +1,240 @@
+[
+ {
+  "id": "watch-01",
+  "name": "Novak Laurent Alcazar · Steel & Opaline Salmon",
+  "character": "Lucia",
+  "area": "Key Lento",
+  "caution": ""
+ },
+ {
+  "id": "watch-02",
+  "name": "B&G Ark Royal Quantum · Titanium & Gray",
+  "character": "Lucia",
+  "area": "Location can vary",
+  "caution": ""
+ },
+ {
+  "id": "watch-03",
+  "name": "B&G Ark Royal Quantum · Titanium & Black",
+  "character": "Jason",
+  "area": "Watson Bay",
+  "caution": ""
+ },
+ {
+  "id": "watch-04",
+  "name": "Crowex Octane Elite · Gold & Black",
+  "character": "Lucia",
+  "area": "Bobcat Key",
+  "caution": ""
+ },
+ {
+  "id": "watch-05",
+  "name": "B&G Ark Royal Ashore Chrono · Platinum & Blue",
+  "character": "Lucia",
+  "area": "Capri",
+  "caution": ""
+ },
+ {
+  "id": "watch-06",
+  "name": "Novak Laurent Argonaut · Steel & Gray",
+  "character": "Jason",
+  "area": "Capri",
+  "caution": ""
+ },
+ {
+  "id": "watch-07",
+  "name": "Crowex Ambassador · Platinum & Diamond",
+  "character": "Jason",
+  "area": "Capri",
+  "caution": ""
+ },
+ {
+  "id": "watch-08",
+  "name": "B&G Ark Royal Ashore · White Gold & Emerald Pavé",
+  "character": "Lucia",
+  "area": "Capri",
+  "caution": ""
+ },
+ {
+  "id": "watch-09",
+  "name": "B&G Ark Royal Ashore · Steel Blue",
+  "character": "Jason",
+  "area": "Belpoint Island",
+  "caution": ""
+ },
+ {
+  "id": "watch-10",
+  "name": "Crowex Octane Orca · Steel & Black",
+  "character": "Jason",
+  "area": "Port Gellhorn",
+  "caution": ""
+ },
+ {
+  "id": "watch-11",
+  "name": "B&G Ark Royal Ashore · Rose Gold & Black",
+  "character": "Lucia",
+  "area": "Waning Sands",
+  "caution": ""
+ },
+ {
+  "id": "watch-12",
+  "name": "Crowex Ambassador Sprunk · White Gold & Green",
+  "character": "Jason",
+  "area": "Lake Tallaloko",
+  "caution": ""
+ },
+ {
+  "id": "watch-13",
+  "name": "Novak Laurent Haute Grandeur · Platinum & Lacquered Blue",
+  "character": "Jason",
+  "area": "Millport",
+  "caution": ""
+ },
+ {
+  "id": "watch-14",
+  "name": "B&G Ark Royal Quantum · Titanium & Blue",
+  "character": "Jason",
+  "area": "Leaf Links",
+  "caution": ""
+ },
+ {
+  "id": "watch-15",
+  "name": "Crowex Octane Kaleidoscope · Gold & Sapphire",
+  "character": "Jason",
+  "area": "Casanova Island",
+  "caution": ""
+ },
+ {
+  "id": "watch-16",
+  "name": "B&G Ark Royal Ashore Chrono · Rose Gold & Blue",
+  "character": "Lucia",
+  "area": "Vespucci Island",
+  "caution": ""
+ },
+ {
+  "id": "watch-17",
+  "name": "Crowex Ambassador · Gold & Diamond",
+  "character": "Lucia",
+  "area": "Vespucci Island",
+  "caution": ""
+ },
+ {
+  "id": "watch-18",
+  "name": "Novak Laurent Argonaut · Platinum & Sapphire",
+  "character": "Jason",
+  "area": "Catalan Key",
+  "caution": ""
+ },
+ {
+  "id": "watch-19",
+  "name": "B&G Ark Royal Ashore Chrono · Platinum & White",
+  "character": "Lucia",
+  "area": "Dalton Island",
+  "caution": ""
+ },
+ {
+  "id": "watch-20",
+  "name": "Crowex Submerge Ratface · Steel & Black",
+  "character": "Jason",
+  "area": "Ocean Beach",
+  "caution": ""
+ },
+ {
+  "id": "watch-21",
+  "name": "Novak Laurent Haute Grandeur · Platinum & Lacquered Green",
+  "character": "Jason",
+  "area": "Ocean Beach",
+  "caution": ""
+ },
+ {
+  "id": "watch-22",
+  "name": "Novak Laurent Haute Grandeur · Platinum & Lacquered Red",
+  "character": "Lucia",
+  "area": "Vice Beach · encounter choice",
+  "caution": "Choice-dependent encounter reported; the consequences and later alternatives need verification."
+ },
+ {
+  "id": "watch-23",
+  "name": "Crowex Ambassador · Rose Gold & Turquoise Stone",
+  "character": "Lucia",
+  "area": "Port Vice City",
+  "caution": ""
+ },
+ {
+  "id": "watch-24",
+  "name": "Crowex Ambassador Breakfast · Platinum & Icy Blue",
+  "character": "Lucia",
+  "area": "Crosstown",
+  "caution": ""
+ },
+ {
+  "id": "watch-25",
+  "name": "Novak Laurent Argonaut · Rose Gold & Blue",
+  "character": "Jason",
+  "area": "Rockridge",
+  "caution": ""
+ },
+ {
+  "id": "watch-26",
+  "name": "Crowex Ambassador · Gold & White",
+  "character": "Lucia",
+  "area": "Little Cuba",
+  "caution": ""
+ },
+ {
+  "id": "watch-27",
+  "name": "Novak Laurent Haute Grandeur · Yellow Gold & Opaline White",
+  "character": "Jason",
+  "area": "Little Cuba",
+  "caution": ""
+ },
+ {
+  "id": "watch-28",
+  "name": "B&G Ark Royal Ashore · White Gold & Sapphire Pavé",
+  "character": "Jason",
+  "area": "Balsero",
+  "caution": ""
+ },
+ {
+  "id": "watch-29",
+  "name": "Crowex Submerge · Yellow Gold & Green",
+  "character": "Lucia",
+  "area": "Balsero",
+  "caution": ""
+ },
+ {
+  "id": "watch-30",
+  "name": "Crowex Octane Midas · Gold & Diamond",
+  "character": "Lucia",
+  "area": "Balsero",
+  "caution": ""
+ },
+ {
+  "id": "watch-31",
+  "name": "Crowex Octane Plutus · Platinum & Icy Blue",
+  "character": "Lucia",
+  "area": "Airport area",
+  "caution": ""
+ },
+ {
+  "id": "watch-32",
+  "name": "B&G Ark Royal Ashore · Black Ceramic",
+  "character": "Jason",
+  "area": "Vice City airport",
+  "caution": ""
+ },
+ {
+  "id": "watch-33",
+  "name": "Novak Laurent Argonaut · Platinum & Diamond",
+  "character": "Lucia",
+  "area": "Southside",
+  "caution": ""
+ },
+ {
+  "id": "watch-34",
+  "name": "B&G Ark Royal Ashore · Rose Gold & Blue",
+  "character": "Jason",
+  "area": "Southside",
+  "caution": ""
+ }
+]

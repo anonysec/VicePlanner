@@ -1,0 +1,332 @@
+[
+ {
+  "id": "guns-1",
+  "name": "Scorpio Nipper .38",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-2",
+  "name": "Klose K17",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-3",
+  "name": "Duke 1922",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-4",
+  "name": "Girardi ES9",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-5",
+  "name": "Girardi ES18",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-6",
+  "name": "Klose K17 MCD",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-7",
+  "name": "Schlamm DRX",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-8",
+  "name": "Fairview Kalinga .50",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-9",
+  "name": "Hawk & Little .38",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-10",
+  "name": "Duke Mustang .357",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-11",
+  "name": "Wortham WCR1",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-12",
+  "name": "Scorpio Akulus",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-13",
+  "name": "VOM Feuer VF5",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-14",
+  "name": "Wortham W-10",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-15",
+  "name": "Zhang Wu Type 9",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-16",
+  "name": "Deever Tech DSG",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-17",
+  "name": "VOM Feuer VF5C",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-18",
+  "name": "Schlamm DW-9",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-19",
+  "name": "DZI Vatra",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-20",
+  "name": "ADB PD-90",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-21",
+  "name": "Mason & Keen Longshot",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-22",
+  "name": "Fortune & Son Moreland 850",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-23",
+  "name": "Girardi Verro",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-24",
+  "name": "Girardi AZ1200",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-25",
+  "name": "Fortune & Son Gorse 425",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-26",
+  "name": "Shrewsbury Drifter",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-27",
+  "name": "Shrewsbury Hobo",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-28",
+  "name": "Mason & Keen Shortstraw",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-29",
+  "name": "Goodwin Comshot 12",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-30",
+  "name": "Girardi Super400",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-31",
+  "name": "Kozlov KVGA-12",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-32",
+  "name": "Kozlov KZ-59",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-33",
+  "name": "Hillinger Heathen",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-34",
+  "name": "Duke 556",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-35",
+  "name": "Kozlov Hind",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-36",
+  "name": "VOM Feuer VF-G1",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-37",
+  "name": "ADB FRA",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-38",
+  "name": "Wortham W-22",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-39",
+  "name": "Hillinger M306",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-40",
+  "name": "Hawk & Little Mediator",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-41",
+  "name": "Wortham W-14",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-42",
+  "name": "Hillinger M306 TMR",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-43",
+  "name": "Fairview FF-SR",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-44",
+  "name": "Shrewsbury SM-69",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-45",
+  "name": "Shrewsbury SMS-01",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-46",
+  "name": "Fortune & Son Laird 350",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-47",
+  "name": "Fairview FF-50",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-48",
+  "name": "Goodwin LMG 6",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-49",
+  "name": "ADB M350",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-50",
+  "name": "Hillinger Boomer",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-51",
+  "name": "Deever Tech GLR40",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-52",
+  "name": "Haunser H-AT",
+  "group": "Guns"
+ },
+ {
+  "id": "guns-53",
+  "name": "Hawk & Little Morgan",
+  "group": "Guns"
+ },
+ {
+  "id": "melee-1",
+  "name": "Baseball Bat",
+  "group": "Melee"
+ },
+ {
+  "id": "melee-2",
+  "name": "Brass Knuckles",
+  "group": "Melee"
+ },
+ {
+  "id": "melee-3",
+  "name": "Hammer",
+  "group": "Melee"
+ },
+ {
+  "id": "melee-4",
+  "name": "Golf Club",
+  "group": "Melee"
+ },
+ {
+  "id": "melee-5",
+  "name": "Knife",
+  "group": "Melee"
+ },
+ {
+  "id": "melee-6",
+  "name": "Heavy-Duty Blade",
+  "group": "Melee"
+ },
+ {
+  "id": "melee-7",
+  "name": "Wrench",
+  "group": "Melee"
+ },
+ {
+  "id": "melee-8",
+  "name": "Pool Cue",
+  "group": "Melee"
+ },
+ {
+  "id": "melee-9",
+  "name": "Switchblade",
+  "group": "Melee"
+ },
+ {
+  "id": "explosives-1",
+  "name": "Flash Grenade",
+  "group": "Explosives"
+ },
+ {
+  "id": "explosives-2",
+  "name": "Frag Grenade",
+  "group": "Explosives"
+ },
+ {
+  "id": "explosives-3",
+  "name": "Molotov",
+  "group": "Explosives"
+ },
+ {
+  "id": "explosives-4",
+  "name": "Sticky Bomb",
+  "group": "Explosives"
+ }
+]

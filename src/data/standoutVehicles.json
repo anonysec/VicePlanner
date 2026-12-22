@@ -1,0 +1,1905 @@
+[
+ {
+  "id": "anarchist-dominator",
+  "name": "Anarchist Dominator",
+  "source": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "group": "Ripped & Shredded",
+  "area": "Vice-Dale County > Crosstown"
+ },
+ {
+  "id": "blazin-phoenix",
+  "name": "Blazin’ Phoenix",
+  "source": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "group": "Ripped & Shredded"
+ },
+ {
+  "id": "bloodbath-phoenix",
+  "name": "Bloodbath Phoenix",
+  "source": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "group": "Ripped & Shredded",
+  "area": "Vice-Dale County > Salton"
+ },
+ {
+  "id": "bullion-gauntlet",
+  "name": "Bullion Gauntlet",
+  "source": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "group": "Ripped & Shredded",
+  "area": "Lummox County > Millport"
+ },
+ {
+  "id": "cherry-bomb-chino",
+  "name": "Cherry Bomb Chino",
+  "source": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "group": "Ripped & Shredded",
+  "area": "Vice-Dale County > Little Cuba"
+ },
+ {
+  "id": "citrus-ganado",
+  "name": "Citrus Ganado",
+  "source": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "group": "Ripped & Shredded",
+  "area": "Mariana County"
+ },
+ {
+  "id": "devil-s-rope-gauntlet",
+  "name": "Devil’s Rope Gauntlet",
+  "source": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "group": "Ripped & Shredded",
+  "area": "Kelly County > Ambrosia"
+ },
+ {
+  "id": "emancipator-stallion",
+  "name": "Emancipator Stallion",
+  "source": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "group": "Ripped & Shredded",
+  "area": "Kelly County > Frogswater"
+ },
+ {
+  "id": "firebug-dominator",
+  "name": "Firebug Dominator",
+  "source": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "group": "Ripped & Shredded",
+  "area": "Kelly County > Port Gellhorn"
+ },
+ {
+  "id": "martha-s-vamos",
+  "name": "Martha’s Vamos",
+  "source": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "group": "Ripped & Shredded",
+  "area": "Lummox County > Bonanza"
+ },
+ {
+  "id": "revenant-gauntlet",
+  "name": "Revenant Gauntlet",
+  "source": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "group": "Ripped & Shredded",
+  "area": "Kelly County > Ambrosia"
+ },
+ {
+  "id": "soaring-phoenix",
+  "name": "Soaring Phoenix",
+  "source": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "group": "Ripped & Shredded",
+  "area": "Mariana County > Watson Bay"
+ },
+ {
+  "id": "axanthic-transgressor",
+  "name": "Axanthic Transgressor",
+  "source": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "group": "Ripped & Shredded",
+  "area": "ULTIMATE EDITION EXCLUSIVE"
+ },
+ {
+  "id": "murica-dominator",
+  "name": "Murica Dominator",
+  "source": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+  "group": "Stock Car",
+  "area": "Vice-Dale County > Port Vice City"
+ },
+ {
+  "id": "battler-picador",
+  "name": "Battler Picador",
+  "source": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+  "group": "Stock Car",
+  "area": "Kelly County"
+ },
+ {
+  "id": "blue-drake-penumbra",
+  "name": "Blue Drake Penumbra",
+  "source": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+  "group": "Stock Car",
+  "area": "Location #1: Kelly County > Ambrosia"
+ },
+ {
+  "id": "burning-cypher",
+  "name": "Burning Cypher",
+  "source": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+  "group": "Stock Car",
+  "area": "Kelly County > Port Gellhorn"
+ },
+ {
+  "id": "darkling-dominator",
+  "name": "Darkling Dominator",
+  "source": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+  "group": "Stock Car",
+  "area": "Kelly County > Gellhorn Raceway"
+ },
+ {
+  "id": "seaspray-emerus",
+  "name": "Seaspray Emerus",
+  "source": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+  "group": "Stock Car",
+  "area": "Mariana County > Capri"
+ },
+ {
+  "id": "status-rsx",
+  "name": "Status RSX",
+  "source": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+  "group": "Stock Car",
+  "area": "Kelly County"
+ },
+ {
+  "id": "cereza-manana",
+  "name": "Cereza Manana",
+  "source": "https://www.powerpyx.com/gta-6-lowriders-standout-vehicle-locations/",
+  "group": "Lowriders"
+ },
+ {
+  "id": "seafoam-picador",
+  "name": "Seafoam Picador",
+  "source": "https://www.powerpyx.com/gta-6-lowriders-standout-vehicle-locations/",
+  "group": "Lowriders",
+  "area": "Vice-Dale County > Ocean Beach"
+ },
+ {
+  "id": "sunrise-emperor",
+  "name": "Sunrise Emperor",
+  "source": "https://www.powerpyx.com/gta-6-lowriders-standout-vehicle-locations/",
+  "group": "Lowriders",
+  "area": "Vice-Dale County > Stockyard"
+ },
+ {
+  "id": "teniente-manana",
+  "name": "Teniente Manana",
+  "source": "https://www.powerpyx.com/gta-6-lowriders-standout-vehicle-locations/",
+  "group": "Lowriders",
+  "area": "Mariana County > Hamlet"
+ },
+ {
+  "id": "verdant-buccaneer",
+  "name": "Verdant Buccaneer",
+  "source": "https://www.powerpyx.com/gta-6-lowriders-standout-vehicle-locations/",
+  "group": "Lowriders",
+  "area": "Lummox County > East Lummox County"
+ },
+ {
+  "id": "driveshaft-journey",
+  "name": "Driveshaft Journey",
+  "source": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+  "group": "Driveshaft Famous",
+  "area": "Mariana County > Watson Bay"
+ },
+ {
+  "id": "driveshaft-marshall",
+  "name": "Driveshaft Marshall",
+  "source": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+  "group": "Driveshaft Famous",
+  "area": "Kelly County > Port Gellhorn"
+ },
+ {
+  "id": "driveshaft-devanity",
+  "name": "Driveshaft Devanity",
+  "source": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+  "group": "Driveshaft Famous",
+  "area": "Leonard County > North Leonard County"
+ },
+ {
+  "id": "driveshaft-banshee",
+  "name": "Driveshaft Banshee",
+  "source": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+  "group": "Driveshaft Famous",
+  "area": "Vice-Dale County > Hamlet"
+ },
+ {
+  "id": "driveshaft-sovereign",
+  "name": "Driveshaft Sovereign",
+  "source": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+  "group": "Driveshaft Famous",
+  "area": "Kelly County > South Kelly County"
+ },
+ {
+  "id": "driveshaft-youga",
+  "name": "Driveshaft Youga",
+  "source": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+  "group": "Driveshaft Famous",
+  "area": "Lummox County > Millport"
+ },
+ {
+  "id": "driveshaft-gauntlet",
+  "name": "Driveshaft Gauntlet",
+  "source": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+  "group": "Driveshaft Famous",
+  "area": "Lummox County > Grayson"
+ },
+ {
+  "id": "driveshaft-hustler",
+  "name": "Driveshaft Hustler",
+  "source": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+  "group": "Driveshaft Famous",
+  "area": "Mariana County > Key Lento"
+ },
+ {
+  "id": "1010-cheetah",
+  "name": "1010 Cheetah",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe"
+ },
+ {
+  "id": "andrew-node-s-thrax",
+  "name": "Andrew Node’s Thrax",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > Starfish Island"
+ },
+ {
+  "id": "atlantic-volatus",
+  "name": "Atlantic Volatus",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > VCIA"
+ },
+ {
+  "id": "avalanche-supervolito",
+  "name": "Avalanche Supervolito",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > Tequesta"
+ },
+ {
+  "id": "cellerica-shamal",
+  "name": "Cellerica Shamal",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Leonard County > Bellville"
+ },
+ {
+  "id": "dante-s-vitello",
+  "name": "Dante’s Vitello",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > Starfish Island"
+ },
+ {
+  "id": "diamond-jubilee",
+  "name": "Diamond Jubilee",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Mariana County > Capri"
+ },
+ {
+  "id": "dolce-vita-rsx",
+  "name": "Dolce Vita RSX",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > Vespucci Island"
+ },
+ {
+  "id": "dragonfly-volatus",
+  "name": "Dragonfly Volatus",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > Downtown"
+ },
+ {
+  "id": "dragon-gate-furia",
+  "name": "Dragon Gate Furia",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > Washington Beach"
+ },
+ {
+  "id": "fatstaks-dubsta",
+  "name": "Fatstaks Dubsta",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > Starfish Island"
+ },
+ {
+  "id": "gentrifier-comet",
+  "name": "Gentrifier Comet",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe"
+ },
+ {
+  "id": "honeycomb-emerus",
+  "name": "Honeycomb Emerus",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > Crosstown"
+ },
+ {
+  "id": "mosaic-dibnah",
+  "name": "Mosaic Dibnah",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > Dalton Island"
+ },
+ {
+  "id": "purple-drank-emerus",
+  "name": "Purple Drank Emerus",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > Waxman Island"
+ },
+ {
+  "id": "raul-s-tempesta",
+  "name": "Raul’s Tempesta",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe"
+ },
+ {
+  "id": "royal-ruby-emerus",
+  "name": "Royal Ruby Emerus",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > Vespucci Island"
+ },
+ {
+  "id": "typhoon-squalo",
+  "name": "Typhoon Squalo",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > Washington Beach"
+ },
+ {
+  "id": "preziosa-cheetah",
+  "name": "Preziosa Cheetah",
+  "source": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "group": "Ultra-Luxe",
+  "area": "Vice-Dale County > Tequesta Retreat"
+ },
+ {
+  "id": "bareback-cypher",
+  "name": "Bareback Cypher",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Vice-Dale County > Crosstown"
+ },
+ {
+  "id": "black-widow-emerus",
+  "name": "Black Widow Emerus",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Vice-Dale County > Port Vice City"
+ },
+ {
+  "id": "bloodless-jugular",
+  "name": "Bloodless Jugular",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Leonard County > Belville"
+ },
+ {
+  "id": "chameleon-elegy",
+  "name": "Chameleon Elegy",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Vice-Dale County > Ocean Beach"
+ },
+ {
+  "id": "drifter-elegy",
+  "name": "Drifter Elegy",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Kelly County > Gellhorn Raceway"
+ },
+ {
+  "id": "hornet-growler",
+  "name": "Hornet Growler",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Vice-Dale County > Ocean Beach"
+ },
+ {
+  "id": "kinetic-dominator",
+  "name": "Kinetic Dominator",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Vice-Dale County > Rockridge"
+ },
+ {
+  "id": "lagoon-schafter",
+  "name": "Lagoon Schafter",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Vice-Dale County > Ocean Beach"
+ },
+ {
+  "id": "mojito-tempesta",
+  "name": "Mojito Tempesta",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Vice-Dale County > Tequesta Retreat"
+ },
+ {
+  "id": "moses-sultan",
+  "name": "Moses’ Sultan",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer"
+ },
+ {
+  "id": "nightlight-schafter",
+  "name": "Nightlight Schafter",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Vice-Dale County > Little Cuba"
+ },
+ {
+  "id": "pixel-elegy",
+  "name": "Pixel Elegy",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Mariana County > Capri"
+ },
+ {
+  "id": "twinstripe-vigero",
+  "name": "Twinstripe Vigero",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Mariana County > Key Lento"
+ },
+ {
+  "id": "tsunami-zorrusso",
+  "name": "Tsunami Zorrusso",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Vice-Dale County > Peacock Bay"
+ },
+ {
+  "id": "vice-vinyl-coquette",
+  "name": "Vice Vinyl Coquette",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "Vice-Dale County > Vespucci Island"
+ },
+ {
+  "id": "yago-s-elegy",
+  "name": "Yago’s Elegy",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer"
+ },
+ {
+  "id": "venturas-blvd-elegy",
+  "name": "Venturas Blvd Elegy",
+  "source": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "group": "Street Racer",
+  "area": "GTA+ Exclusive"
+ },
+ {
+  "id": "burnished-alvino",
+  "name": "Burnished Alvino",
+  "source": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+  "group": "Race Bikes",
+  "area": "Vice-Dale County > Starfish Island"
+ },
+ {
+  "id": "crushed-velvet-double-t",
+  "name": "Crushed Velvet Double-T",
+  "source": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+  "group": "Race Bikes"
+ },
+ {
+  "id": "emilio-s-lectro",
+  "name": "Emilio’s Lectro",
+  "source": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+  "group": "Race Bikes",
+  "area": "Vice-Dale County > Rockridge"
+ },
+ {
+  "id": "highwayman-sanchez",
+  "name": "Highwayman Sanchez",
+  "source": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+  "group": "Race Bikes"
+ },
+ {
+  "id": "kd-s-sfb-1000",
+  "name": "KD’s SFB 1000",
+  "source": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+  "group": "Race Bikes"
+ },
+ {
+  "id": "memorial-sanchez",
+  "name": "Memorial Sanchez",
+  "source": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+  "group": "Race Bikes"
+ },
+ {
+  "id": "pacific-manchez",
+  "name": "Pacific Manchez",
+  "source": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+  "group": "Race Bikes",
+  "area": "Kelly County > South Kelly County"
+ },
+ {
+  "id": "pharaoh-sanchez",
+  "name": "Pharaoh Sanchez",
+  "source": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+  "group": "Race Bikes",
+  "area": "Kelly County > Wild Hog Point"
+ },
+ {
+  "id": "royal-sanchez",
+  "name": "Royal Sanchez",
+  "source": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+  "group": "Race Bikes",
+  "area": "Mariana County"
+ },
+ {
+  "id": "smokescreen-carbon-rs",
+  "name": "Smokescreen Carbon RS",
+  "source": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+  "group": "Race Bikes",
+  "area": "Kelly County > Port Gellhorn"
+ },
+ {
+  "id": "tropical-manchez",
+  "name": "Tropical Manchez",
+  "source": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+  "group": "Race Bikes",
+  "area": "Vice-Dale County > Southside"
+ },
+ {
+  "id": "apocalypse-stallion",
+  "name": "Apocalypse Stallion",
+  "source": "https://www.powerpyx.com/gta-6-demolition-derby-standout-vehicle-locations/",
+  "group": "Demolition Derby",
+  "area": "Lummox County > Moreau"
+ },
+ {
+  "id": "cheshire-rebel",
+  "name": "Cheshire Rebel",
+  "source": "https://www.powerpyx.com/gta-6-demolition-derby-standout-vehicle-locations/",
+  "group": "Demolition Derby",
+  "area": "Kelly County"
+ },
+ {
+  "id": "getaway-grouse",
+  "name": "Getaway Grouse",
+  "source": "https://www.powerpyx.com/gta-6-demolition-derby-standout-vehicle-locations/",
+  "group": "Demolition Derby",
+  "area": "Kelly County > Ambrosia"
+ },
+ {
+  "id": "gravekeeper-walton",
+  "name": "Gravekeeper Walton",
+  "source": "https://www.powerpyx.com/gta-6-demolition-derby-standout-vehicle-locations/",
+  "group": "Demolition Derby",
+  "area": "Lummox County > Grayson"
+ },
+ {
+  "id": "thirsty-grouse",
+  "name": "Thirsty Grouse",
+  "source": "https://www.powerpyx.com/gta-6-demolition-derby-standout-vehicle-locations/",
+  "group": "Demolition Derby",
+  "area": "Lummox County > Moreau"
+ },
+ {
+  "id": "trash-rebel",
+  "name": "Trash Rebel",
+  "source": "https://www.powerpyx.com/gta-6-demolition-derby-standout-vehicle-locations/",
+  "group": "Demolition Derby",
+  "area": "Kelly County > Ambrosia"
+ },
+ {
+  "id": "love-buggy-outlaw",
+  "name": "Love Buggy Outlaw",
+  "source": "https://www.powerpyx.com/gta-6-mudder-standout-vehicle-locations/",
+  "group": "Mudder",
+  "area": "Kelly County > Port Gellhorn"
+ },
+ {
+  "id": "mud-crasher-rancher",
+  "name": "Mud Crasher Rancher",
+  "source": "https://www.powerpyx.com/gta-6-mudder-standout-vehicle-locations/",
+  "group": "Mudder",
+  "area": "Kelly County > Port Gellhorn"
+ },
+ {
+  "id": "sunset-sanchez",
+  "name": "Sunset Sanchez",
+  "source": "https://www.powerpyx.com/gta-6-mudder-standout-vehicle-locations/",
+  "group": "Mudder",
+  "area": "Lummox County > Grayson"
+ },
+ {
+  "id": "tormentor-street-blazer",
+  "name": "Tormentor Street Blazer",
+  "source": "https://www.powerpyx.com/gta-6-mudder-standout-vehicle-locations/",
+  "group": "Mudder",
+  "area": "Lummox County > Bonanza"
+ },
+ {
+  "id": "venomous-marshall",
+  "name": "Venomous Marshall",
+  "source": "https://www.powerpyx.com/gta-6-mudder-standout-vehicle-locations/",
+  "group": "Mudder",
+  "area": "Vice-Dale County > Hamlet"
+ },
+ {
+  "id": "wyman-s-67-dominator-buggy",
+  "name": "Wyman’s ’67 Dominator Buggy",
+  "source": "https://www.powerpyx.com/gta-6-mudder-standout-vehicle-locations/",
+  "group": "Mudder",
+  "area": "Mariana County > Watson Bay"
+ },
+ {
+  "id": "blue-silk-walton",
+  "name": "Blue Silk Walton",
+  "source": "https://www.powerpyx.com/gta-6-donks-standout-vehicle-locations/",
+  "group": "Donks",
+  "area": "Vice-Dale County > Rockridge"
+ },
+ {
+  "id": "bourbon-windsor",
+  "name": "Bourbon Windsor",
+  "source": "https://www.powerpyx.com/gta-6-donks-standout-vehicle-locations/",
+  "group": "Donks",
+  "area": "Vice-Dale County > Stockyard"
+ },
+ {
+  "id": "charred-toros",
+  "name": "Charred Toros",
+  "source": "https://www.powerpyx.com/gta-6-donks-standout-vehicle-locations/",
+  "group": "Donks",
+  "area": "Vice-Dale County > La Perle"
+ },
+ {
+  "id": "peppermint-stanier",
+  "name": "Peppermint Stanier",
+  "source": "https://www.powerpyx.com/gta-6-donks-standout-vehicle-locations/",
+  "group": "Donks",
+  "area": "Vice-Dale County > La Perle"
+ },
+ {
+  "id": "pink-gin-tulip",
+  "name": "Pink Gin Tulip",
+  "source": "https://www.powerpyx.com/gta-6-donks-standout-vehicle-locations/",
+  "group": "Donks",
+  "area": "Vice-Dale County > La Perle"
+ },
+ {
+  "id": "blazing-mallard",
+  "name": "Blazing Mallard",
+  "source": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+  "group": "Hot Rods",
+  "area": "Mariana County > Bobcat Key"
+ },
+ {
+  "id": "blood-fever-sovereign",
+  "name": "Blood Fever Sovereign",
+  "source": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+  "group": "Hot Rods",
+  "area": "Vice-Dale County > La Perle"
+ },
+ {
+  "id": "brimstone-golfer",
+  "name": "Brimstone Golfer",
+  "source": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+  "group": "Hot Rods",
+  "area": "Vice-Dale County > Leaf Links"
+ },
+ {
+  "id": "broken-oak-bobcat",
+  "name": "Broken Oak Bobcat",
+  "source": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+  "group": "Hot Rods",
+  "area": "Leonard County > North Leonard County"
+ },
+ {
+  "id": "caliente-picador",
+  "name": "Caliente Picador",
+  "source": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+  "group": "Hot Rods",
+  "area": "Mariana County"
+ },
+ {
+  "id": "oxygen-zombie-bobber",
+  "name": "Oxygen Zombie Bobber",
+  "source": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+  "group": "Hot Rods",
+  "area": "Vice-Dale County > Washington Beach"
+ },
+ {
+  "id": "rampant-stallion",
+  "name": "Rampant Stallion",
+  "source": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+  "group": "Hot Rods",
+  "area": "Leonard County > Waning Sands"
+ },
+ {
+  "id": "red-hot-hustler",
+  "name": "Red Hot Hustler",
+  "source": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+  "group": "Hot Rods",
+  "area": "Mariana County > Capri"
+ },
+ {
+  "id": "rocket-slamvan",
+  "name": "Rocket Slamvan",
+  "source": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+  "group": "Hot Rods",
+  "area": "Mariana County > Watson Bay"
+ },
+ {
+  "id": "turbo-ruiner",
+  "name": "Turbo Ruiner",
+  "source": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+  "group": "Hot Rods",
+  "area": "Mariana County > Key Lento"
+ },
+ {
+  "id": "applesauce-bobcat",
+  "name": "Applesauce Bobcat",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "beast-chino",
+  "name": "Beast Chino",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "class-act-comet",
+  "name": "Class Act Comet",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "dogfight-fcr",
+  "name": "Dogfight FCR",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "grady-s-slamvan",
+  "name": "Grady’s Slamvan",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "holdout-sungrazer",
+  "name": "Holdout Sungrazer",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "kyle-s-mallard",
+  "name": "Kyle’s Mallard",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "magma-cliffhanger",
+  "name": "Magma Cliffhanger",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "meteor-duster",
+  "name": "Meteor Duster",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "obsidian-sovereign",
+  "name": "Obsidian Sovereign",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "oubliette-coquette",
+  "name": "Oubliette Coquette",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "peacock-sovereign",
+  "name": "Peacock Sovereign",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "raul-s-coquette-classic",
+  "name": "Raul’s Coquette Classic",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "sal-s-chino",
+  "name": "Sal’s Chino",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "silver-bullet-mallard",
+  "name": "Silver Bullet Mallard",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "spiderweb-coquette",
+  "name": "Spiderweb Coquette",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "springtime-sungrazer",
+  "name": "Springtime Sungrazer",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "stolen-valor-300-h",
+  "name": "Stolen Valor 300-H",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "endurance-mamba-gt",
+  "name": "Endurance Mamba GT",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "revival-kit-car",
+  "name": "Revival Kit Car",
+  "source": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "group": "Retro"
+ },
+ {
+  "id": "monarch-avarus",
+  "name": "Monarch Avarus",
+  "source": "https://www.powerpyx.com/gta-6-chopper-standout-vehicle-locations/",
+  "group": "Chopper",
+  "area": "Leonard County > Belville"
+ },
+ {
+  "id": "gultist-nightblade",
+  "name": "Gultist Nightblade",
+  "source": "https://www.powerpyx.com/gta-6-chopper-standout-vehicle-locations/",
+  "group": "Chopper",
+  "area": "Vice-Dale County > Balsero"
+ },
+ {
+  "id": "emerald-zombie-bobber",
+  "name": "Emerald Zombie Bobber",
+  "source": "https://www.powerpyx.com/gta-6-chopper-standout-vehicle-locations/",
+  "group": "Chopper",
+  "area": "Lummox County > Grayson"
+ },
+ {
+  "id": "final-chapter-avarus",
+  "name": "Final Chapter Avarus",
+  "source": "https://www.powerpyx.com/gta-6-chopper-standout-vehicle-locations/",
+  "group": "Chopper",
+  "area": "Kelly County > Ambrosia"
+ },
+ {
+  "id": "hellraiser-avarus",
+  "name": "Hellraiser Avarus",
+  "source": "https://www.powerpyx.com/gta-6-chopper-standout-vehicle-locations/",
+  "group": "Chopper",
+  "area": "Lummox County > Millport"
+ },
+ {
+  "id": "midnight-sun-avarus",
+  "name": "Midnight Sun Avarus",
+  "source": "https://www.powerpyx.com/gta-6-chopper-standout-vehicle-locations/",
+  "group": "Chopper",
+  "area": "Vice-Dale County > Hamlet"
+ },
+ {
+  "id": "searing-zombie-bobber",
+  "name": "Searing Zombie Bobber",
+  "source": "https://www.powerpyx.com/gta-6-chopper-standout-vehicle-locations/",
+  "group": "Chopper",
+  "area": "Leonard County > Belville"
+ },
+ {
+  "id": "cherry-popper-boxville",
+  "name": "Cherry Popper Boxville",
+  "source": "https://www.powerpyx.com/gta-6-topper-standout-vehicle-locations/",
+  "group": "Topper",
+  "area": "Mariana County > Grassrivers"
+ },
+ {
+  "id": "cousin-carlo-s-akane",
+  "name": "Cousin Carlo’s Akane",
+  "source": "https://www.powerpyx.com/gta-6-topper-standout-vehicle-locations/",
+  "group": "Topper",
+  "area": "Mariana County > Key Lento"
+ },
+ {
+  "id": "fruit-outlet-walton",
+  "name": "Fruit Outlet Walton",
+  "source": "https://www.powerpyx.com/gta-6-topper-standout-vehicle-locations/",
+  "group": "Topper",
+  "area": "Kelly County > Port Gellhorn"
+ },
+ {
+  "id": "red-apple-orchard-rancher",
+  "name": "Red Apple Orchard Rancher",
+  "source": "https://www.powerpyx.com/gta-6-topper-standout-vehicle-locations/",
+  "group": "Topper",
+  "area": "Kelly County > Manifest Canyon"
+ },
+ {
+  "id": "shrimp-and-save-shifter",
+  "name": "Shrimp and Save Shifter",
+  "source": "https://www.powerpyx.com/gta-6-topper-standout-vehicle-locations/",
+  "group": "Topper",
+  "area": "Mariana County > Key Lento"
+ },
+ {
+  "id": "smush-ganado",
+  "name": "Smush! Ganado",
+  "source": "https://www.powerpyx.com/gta-6-topper-standout-vehicle-locations/",
+  "group": "Topper",
+  "area": "Kelly County > South Kelly County"
+ },
+ {
+  "id": "ambergris-torlan",
+  "name": "Ambergris Torlan",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Leonard County > Waning Sands"
+ },
+ {
+  "id": "big-shot-baller-std",
+  "name": "Big Shot Baller-STD",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Vice-Dale County > Washington Beach"
+ },
+ {
+  "id": "booty-fcr-1000",
+  "name": "Booty FCR 1000",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Vice-Dale County > VCIA"
+ },
+ {
+  "id": "freddie-s-dubsta",
+  "name": "Freddie’s Dubsta",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Leonard County > North Leonard County"
+ },
+ {
+  "id": "buttermilk-comet-retro",
+  "name": "Buttermilk Comet Retro",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Mariana County > Capri"
+ },
+ {
+  "id": "gilded-dubsta",
+  "name": "Gilded Dubsta",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Vice-Dale County > Starfish Island"
+ },
+ {
+  "id": "glamor-caddy",
+  "name": "Glamor Caddy",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Leonard County > Waning Sands"
+ },
+ {
+  "id": "gold-rope-infernus",
+  "name": "Gold Rope Infernus",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Kelly County > Ambrosia"
+ },
+ {
+  "id": "gold-rush-tempesta",
+  "name": "Gold Rush Tempesta",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Vice-Dale County > Ocean Beach"
+ },
+ {
+  "id": "gold-scarab-windsor",
+  "name": "Gold Scarab Windsor",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Leonard County > Vinewood Beach"
+ },
+ {
+  "id": "lustrous-toros",
+  "name": "Lustrous Toros",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Vice-Dale County > Casanova Island"
+ },
+ {
+  "id": "nugget-boomazoom",
+  "name": "Nugget Boomazoom",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Vice-Dale County > Catalan Island"
+ },
+ {
+  "id": "pink-sunset-baller",
+  "name": "Pink Sunset Baller",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Leonard County > Bellville"
+ },
+ {
+  "id": "queen-bee-paragon",
+  "name": "Queen Bee Paragon",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Leonard County > Vinewood Beach"
+ },
+ {
+  "id": "red-queen-dubsta",
+  "name": "Red Queen Dubsta",
+  "source": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+  "group": "Blinged Up",
+  "area": "Vice-Dale County > Leaf Links"
+ },
+ {
+  "id": "azalea-street-blazer",
+  "name": "Azalea Street Blazer",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Mariana County > Watson Bay"
+ },
+ {
+  "id": "beach-candy-bobcat",
+  "name": "Beach Candy Bobcat",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Mariana County > Bobcat Key"
+ },
+ {
+  "id": "bubblegum-growler",
+  "name": "Bubblegum Growler",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Vice-Dale County > Vespucci Island"
+ },
+ {
+  "id": "cotton-candy-devanity",
+  "name": "Cotton Candy Devanity",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Leonard County > Waning Sands"
+ },
+ {
+  "id": "gilf-windsor",
+  "name": "Gilf Windsor",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Mariana County > Capri"
+ },
+ {
+  "id": "glitterbomb-apoc",
+  "name": "Glitterbomb Apoc",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Leonard County > Belville"
+ },
+ {
+  "id": "lipgloss-vitello",
+  "name": "Lipgloss Vitello",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Vice-Dale County > Crosstown"
+ },
+ {
+  "id": "ocean-pearl-cb69",
+  "name": "Ocean Pearl CB69",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Vice-Dale County > Tequesta"
+ },
+ {
+  "id": "party-girl-penumbra",
+  "name": "Party Girl Penumbra",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Mariana County > Capri"
+ },
+ {
+  "id": "pink-champagne-caddy",
+  "name": "Pink Champagne Caddy",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Leonard County > Waning Sands"
+ },
+ {
+  "id": "pink-licorice-astron",
+  "name": "Pink Licorice Astron",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Vice-Dale County > Vespucci Island"
+ },
+ {
+  "id": "princess-jubilee",
+  "name": "Princess Jubilee",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Vice-Dale County > Catalan Island"
+ },
+ {
+  "id": "pussycat-mammatus",
+  "name": "Pussycat Mammatus",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Mariana County"
+ },
+ {
+  "id": "seashell-boomazoom",
+  "name": "Seashell Boomazoom",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Vice-Dale County > Waxman Island"
+ },
+ {
+  "id": "she-s-all-that-blista",
+  "name": "She’s All That Blista",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Kelly County > Port Gellhorn"
+ },
+ {
+  "id": "vanessa-s-growler",
+  "name": "Vanessa’s Growler",
+  "source": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "group": "Girlypop",
+  "area": "Vice-Dale County > La Perle"
+ },
+ {
+  "id": "1776-phantom",
+  "name": "1776 Phantom",
+  "source": "https://www.powerpyx.com/gta-6-patriot-standout-vehicle-locations/",
+  "group": "Patriot",
+  "area": "Kelly County > Ambrosia"
+ },
+ {
+  "id": "allegiance-dorado",
+  "name": "Allegiance Dorado",
+  "source": "https://www.powerpyx.com/gta-6-patriot-standout-vehicle-locations/",
+  "group": "Patriot",
+  "area": "Kelly County > Ambrosia"
+ },
+ {
+  "id": "beer-buggy-bandito",
+  "name": "Beer Buggy Bandito",
+  "source": "https://www.powerpyx.com/gta-6-patriot-standout-vehicle-locations/",
+  "group": "Patriot",
+  "area": "Kelly County > Wild Hog Point"
+ },
+ {
+  "id": "beer-monster-marshall",
+  "name": "Beer Monster Marshall",
+  "source": "https://www.powerpyx.com/gta-6-patriot-standout-vehicle-locations/",
+  "group": "Patriot",
+  "area": "Kelly County > Thrillbilly Mud Club"
+ },
+ {
+  "id": "henshaw-rhode",
+  "name": "Henshaw Rhode",
+  "source": "https://www.powerpyx.com/gta-6-patriot-standout-vehicle-locations/",
+  "group": "Patriot",
+  "area": "Leonard County > Lake Leonida"
+ },
+ {
+  "id": "independence-boomazoom",
+  "name": "Independence Boomazoom",
+  "source": "https://www.powerpyx.com/gta-6-patriot-standout-vehicle-locations/",
+  "group": "Patriot",
+  "area": "Kelly County > Lake Leonida"
+ },
+ {
+  "id": "old-glory-caracara",
+  "name": "Old Glory Caracara",
+  "source": "https://www.powerpyx.com/gta-6-patriot-standout-vehicle-locations/",
+  "group": "Patriot",
+  "area": "Kelly County > Ambrosia"
+ },
+ {
+  "id": "revolutionary-azure",
+  "name": "Revolutionary Azure",
+  "source": "https://www.powerpyx.com/gta-6-patriot-standout-vehicle-locations/",
+  "group": "Patriot",
+  "area": "Mariana County > Key Lento"
+ },
+ {
+  "id": "sweet-land-caddy",
+  "name": "Sweet Land Caddy",
+  "source": "https://www.powerpyx.com/gta-6-patriot-standout-vehicle-locations/",
+  "group": "Patriot",
+  "area": "Kelly County > Ambrosia"
+ },
+ {
+  "id": "shining-sea-squalo",
+  "name": "Shining Sea Squalo",
+  "source": "https://www.powerpyx.com/gta-6-patriot-standout-vehicle-locations/",
+  "group": "Patriot",
+  "area": "Kelly County > Port Gellhorn"
+ },
+ {
+  "id": "truth-justice-caracara",
+  "name": "Truth & Justice Caracara",
+  "source": "https://www.powerpyx.com/gta-6-patriot-standout-vehicle-locations/",
+  "group": "Patriot",
+  "area": "Kelly County > Port Gellhorn"
+ },
+ {
+  "id": "born-free-deviant",
+  "name": "Born Free Deviant",
+  "source": "https://www.powerpyx.com/gta-6-patriot-standout-vehicle-locations/",
+  "group": "Patriot",
+  "area": "ULTIMATE EDITION EXCLUSIVE"
+ },
+ {
+  "id": "big-game-airboat",
+  "name": "Big Game Airboat",
+  "source": "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/",
+  "group": "Swamp Style",
+  "area": "Kelly County > Buckskin Swamp"
+ },
+ {
+  "id": "bogskimmer-sea-sparrow",
+  "name": "Bogskimmer Sea Sparrow",
+  "source": "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/",
+  "group": "Swamp Style",
+  "area": "Kelly County > Buckskin Swamp"
+ },
+ {
+  "id": "camo-caddy",
+  "name": "Camo Caddy",
+  "source": "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/",
+  "group": "Swamp Style",
+  "area": "Kelly County > Buckskin Swamp"
+ },
+ {
+  "id": "dr-sheehan-s-airboat",
+  "name": "Dr Sheehan’s Airboat",
+  "source": "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/",
+  "group": "Swamp Style",
+  "area": "Mariana County > Pelican Valley"
+ },
+ {
+  "id": "gator-shack-bison",
+  "name": "Gator Shack Bison",
+  "source": "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/",
+  "group": "Swamp Style",
+  "area": "Mariana County > Tola Bay"
+ },
+ {
+  "id": "kowaachobee-airboat",
+  "name": "Kowaachobee Airboat",
+  "source": "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/",
+  "group": "Swamp Style",
+  "area": "Kelly County > Buckskin Swamp"
+ },
+ {
+  "id": "naughty-boy-airboat",
+  "name": "Naughty Boy Airboat",
+  "source": "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/",
+  "group": "Swamp Style",
+  "area": "Kelly County > Buckskin Swamp"
+ },
+ {
+  "id": "spec-ops-boomazoom",
+  "name": "Spec Ops Boomazoom",
+  "source": "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/",
+  "group": "Swamp Style",
+  "area": "Kelly County > Manifest Canyon"
+ },
+ {
+  "id": "swampy-sal-s-caddy",
+  "name": "Swampy Sal’s Caddy",
+  "source": "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/",
+  "group": "Swamp Style",
+  "area": "Kelly County > Buckskin Swamp"
+ },
+ {
+  "id": "will-o-the-wisp-airboat",
+  "name": "Will O’ The Wisp Airboat",
+  "source": "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/",
+  "group": "Swamp Style",
+  "area": "Kelly County > Buckskin Swamp"
+ },
+ {
+  "id": "beer-nuts-yosemite",
+  "name": "Beer Nuts Yosemite",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "berserker-sanchez",
+  "name": "Berserker Sanchez",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "big-cat-furia",
+  "name": "Big Cat Furia",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "black-dragon-mallard",
+  "name": "Black Dragon Mallard",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "black-dragon-maverick",
+  "name": "Black Dragon Maverick",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "busted-cheater-rebel",
+  "name": "Busted Cheater Rebel",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "celebration-caddy",
+  "name": "Celebration Caddy",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "cellerica-caddy",
+  "name": "Cellerica Caddy",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "donk-boomazoom",
+  "name": "Donk Boomazoom",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "donk-caddy",
+  "name": "Donk Caddy",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "donk-versus",
+  "name": "Donk Versus",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "diy-chavos",
+  "name": "DIY Chavos",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "erotic-journey",
+  "name": "Erotic Journey",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "flamingo-bobcat",
+  "name": "Flamingo Bobcat",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "finns-reclaimer",
+  "name": "Finns Reclaimer",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "ghosts-exposed-parkland",
+  "name": "Ghosts Exposed Parkland",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "lowrider-boomazoom",
+  "name": "Lowrider Boomazoom",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "lowrider-caddy",
+  "name": "Lowrider Caddy",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "monster-futo",
+  "name": "Monster Futo",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "myways-manchez",
+  "name": "Myways Manchez",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "audacity-sanchez",
+  "name": "Audacity Sanchez",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "audacity-sandking",
+  "name": "Audacity Sandking",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "partytime-caddy",
+  "name": "Partytime Caddy",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "preacher-s-moocher",
+  "name": "Preacher’s Moocher",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "punk-putter-caddy",
+  "name": "Punk Putter Caddy",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "rudolph-tao",
+  "name": "Rudolph Tao",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "speedy-boomazoom",
+  "name": "Speedy Boomazoom",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "truther-burrito",
+  "name": "Truther Burrito",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "westbound-azure",
+  "name": "Westbound Azure",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "yesteryear-boomazoom",
+  "name": "Yesteryear Boomazoom",
+  "source": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+  "group": "Leonida Man"
+ },
+ {
+  "id": "ahol-blista",
+  "name": "Ahol Blista",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art"
+ },
+ {
+  "id": "circles-of-hell-youga",
+  "name": "Circles of Hell Youga",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art"
+ },
+ {
+  "id": "dot-matrix-dibnah",
+  "name": "Dot Matrix Dibnah",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Vice-Dale County > Vespucci Island"
+ },
+ {
+  "id": "elven-queen-youga",
+  "name": "Elven Queen Youga",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Kelly County > South Kelly County"
+ },
+ {
+  "id": "acid-youga",
+  "name": "Acid Youga",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Kelly County > South Kelly County"
+ },
+ {
+  "id": "flower-child-woodland",
+  "name": "Flower Child Woodland",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Mariana County > Key Lento"
+ },
+ {
+  "id": "flower-powered-rancher",
+  "name": "Flower Powered Rancher",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Lummox County > Mount Kagala National Park"
+ },
+ {
+  "id": "hung-carbons-rs",
+  "name": "Hung Carbons RS",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Leonard County > Belville"
+ },
+ {
+  "id": "interdimensional-youga",
+  "name": "Interdimensional Youga",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Lummox County > South West Lummox County"
+ },
+ {
+  "id": "king-of-swing-youga",
+  "name": "King of Swing Youga",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Mariana County > Watson Bay"
+ },
+ {
+  "id": "pop-art-cypher",
+  "name": "Pop Art Cypher",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Vice-Dale County > Bayside"
+ },
+ {
+  "id": "splattered-vitello",
+  "name": "Splattered Vitello",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Mariana County > Capri"
+ },
+ {
+  "id": "street-art-squalo",
+  "name": "Street Art Squalo",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Mariana County > Key Lento"
+ },
+ {
+  "id": "tap-tap-walton",
+  "name": "Tap-Tap Walton",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Vice-Dale County > La Perle"
+ },
+ {
+  "id": "third-eye-youga",
+  "name": "Third Eye Youga",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Lummox County > Grayson"
+ },
+ {
+  "id": "trippin-picador",
+  "name": "Trippin’ Picador",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Kelly County > Frogswater"
+ },
+ {
+  "id": "tropic-dawn-youga",
+  "name": "Tropic Dawn Youga",
+  "source": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "group": "Fine Art",
+  "area": "Mariana County > Key Lento"
+ },
+ {
+  "id": "alpha-bison",
+  "name": "Alpha Bison",
+  "source": "https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/",
+  "group": "Law & Order",
+  "area": "Lummox County > Moreau"
+ },
+ {
+  "id": "cold-case-l35p",
+  "name": "Cold Case L35P",
+  "source": "https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/",
+  "group": "Law & Order",
+  "area": "Mariana County"
+ },
+ {
+  "id": "enforcer-coquette",
+  "name": "Enforcer Coquette",
+  "source": "https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/",
+  "group": "Law & Order",
+  "area": "Mariana County > Capri"
+ },
+ {
+  "id": "lacewing-maverick",
+  "name": "Lacewing Maverick",
+  "source": "https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/",
+  "group": "Law & Order",
+  "area": "Vice-Dale County > Crosstown"
+ },
+ {
+  "id": "valiant-tempesta",
+  "name": "Valiant Tempesta",
+  "source": "https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/",
+  "group": "Law & Order",
+  "area": "Vice-Dale County > Washington Beach"
+ },
+ {
+  "id": "booty-bang-cavalcade",
+  "name": "Booty Bang Cavalcade",
+  "source": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+  "group": "Clout Chaser",
+  "area": "Vice-Dale County > Peacock Bay"
+ },
+ {
+  "id": "booty-bang-nimbus",
+  "name": "Booty Bang Nimbus",
+  "source": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+  "group": "Clout Chaser",
+  "area": "Vice-Dale County > VCIA"
+ },
+ {
+  "id": "copperheads-gauntlet",
+  "name": "Copperheads Gauntlet",
+  "source": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+  "group": "Clout Chaser",
+  "area": "Kelly County > Ambrosia"
+ },
+ {
+  "id": "dwnply-s-schutzen",
+  "name": "Dwnply’s Schutzen",
+  "source": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+  "group": "Clout Chaser",
+  "area": "Vice-Dale County > Stockyard"
+ },
+ {
+  "id": "jackals-caracara",
+  "name": "Jackals Caracara",
+  "source": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+  "group": "Clout Chaser",
+  "area": "Mariana County > Capri"
+ },
+ {
+  "id": "jackals-sanchez",
+  "name": "Jackals Sanchez",
+  "source": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+  "group": "Clout Chaser",
+  "area": "Leonard County > Waning Sands"
+ },
+ {
+  "id": "narcos-cavalcade",
+  "name": "Narcos Cavalcade",
+  "source": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+  "group": "Clout Chaser",
+  "area": "Vice-Dale County > Downtown"
+ },
+ {
+  "id": "rainbow-ripple-l20s",
+  "name": "Rainbow Ripple L20S",
+  "source": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+  "group": "Clout Chaser",
+  "area": "Mariana County"
+ },
+ {
+  "id": "candyman-scorcher",
+  "name": "Candyman Scorcher",
+  "source": "https://www.powerpyx.com/gta-6-pedal-power-standout-vehicle-locations/",
+  "group": "Pedal Power",
+  "area": "Kelly County > Port Gellhorn"
+ },
+ {
+  "id": "ghost-cruiser",
+  "name": "Ghost Cruiser",
+  "source": "https://www.powerpyx.com/gta-6-pedal-power-standout-vehicle-locations/",
+  "group": "Pedal Power",
+  "area": "Kelly County > Port Gellhorn"
+ },
+ {
+  "id": "glacier-erode",
+  "name": "Glacier Erode",
+  "source": "https://www.powerpyx.com/gta-6-pedal-power-standout-vehicle-locations/",
+  "group": "Pedal Power",
+  "area": "Kelly County > Port Gellhorn"
+ },
+ {
+  "id": "immortal-bmx",
+  "name": "Immortal BMX",
+  "source": "https://www.powerpyx.com/gta-6-pedal-power-standout-vehicle-locations/",
+  "group": "Pedal Power",
+  "area": "Vice-Dale County > Hamlet"
+ },
+ {
+  "id": "midsummer-erode",
+  "name": "Midsummer Erode",
+  "source": "https://www.powerpyx.com/gta-6-pedal-power-standout-vehicle-locations/",
+  "group": "Pedal Power",
+  "area": "Lummox County > Bonanza"
+ },
+ {
+  "id": "millionaire-bmx",
+  "name": "Millionaire BMX",
+  "source": "https://www.powerpyx.com/gta-6-pedal-power-standout-vehicle-locations/",
+  "group": "Pedal Power",
+  "area": "Vice-Dale County > Little Cuba"
+ },
+ {
+  "id": "bugstars-burrito",
+  "name": "Bugstars Burrito",
+  "source": "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/",
+  "group": "Throwback",
+  "area": "Mariana County > Capri"
+ },
+ {
+  "id": "cuban-hermes",
+  "name": "Cuban Hermes",
+  "source": "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/",
+  "group": "Throwback",
+  "area": "Kelly County > Draper Island"
+ },
+ {
+  "id": "love-fist-shamal",
+  "name": "Love Fist Shamal",
+  "source": "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/",
+  "group": "Throwback",
+  "area": "Vice-Dale County > VCIA"
+ },
+ {
+  "id": "love-fist-youga",
+  "name": "Love Fist Youga",
+  "source": "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/",
+  "group": "Throwback",
+  "area": "Vice-Dale County > VCIA"
+ },
+ {
+  "id": "malibu-zombie-bobber",
+  "name": "Malibu Zombie Bobber",
+  "source": "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/",
+  "group": "Throwback"
+ },
+ {
+  "id": "blood-moon-bandito",
+  "name": "Blood Moon Bandito",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Hamlet: check beneath a tent at Boone Speedway."
+ },
+ {
+  "id": "brets-rebel",
+  "name": "Bret’s Rebel",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Complete Bret’s hunting target decks, then collect his reward."
+ },
+ {
+  "id": "chrome-street-blazer",
+  "name": "Chrome Street Blazer",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Port Gellhorn: find the construction-site SCOOP container; use the Cut-Off Tool."
+ },
+ {
+  "id": "cultivator-sandking",
+  "name": "Cultivator Sandking",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "North Mariana County: look inside the weed-grow warehouse near Tola Bay."
+ },
+ {
+  "id": "dirt-rocket-zombie-bobber",
+  "name": "Dirt Rocket Zombie Bobber",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Mount Kalaga: check outside a cabin."
+ },
+ {
+  "id": "flipside-enduro",
+  "name": "Flipside Enduro",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "West Kalaga: open the yellow SCOOP container with the Cut-Off Tool."
+ },
+ {
+  "id": "black-moth-kamacho",
+  "name": "Black Moth Kamacho",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Watson Bay: search the lower garage at the La Polilla Negra safehouse."
+ },
+ {
+  "id": "gunrunner-kamacho",
+  "name": "Gunrunner Kamacho",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Balsero: check the Leonida Carrier Warehouse illegal operation."
+ },
+ {
+  "id": "mountain-yosemite",
+  "name": "Mountain Yosemite",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Watson Bay: search the carport near the Pelican River, east of Paradise RV Park Bar."
+ },
+ {
+  "id": "muckspreader-bandito",
+  "name": "Muckspreader Bandito",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Hamlet junkyard: clear the forklift blocking the SCOOP container, then cut its lock."
+ },
+ {
+  "id": "nancys-crawler",
+  "name": "Nancy’s Crawler",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Moreau: visit the Manifest Canyon tower, return later and read its computer before checking Nancy’s garage. Code 6156."
+ },
+ {
+  "id": "sandblasted-cliffhanger",
+  "name": "Sandblasted Cliffhanger",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Breakwater Quarry: search the freight containers; the Cut-Off Tool is needed."
+ },
+ {
+  "id": "sludge-wraith-injection",
+  "name": "Sludge Wraith Injection",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Near Thrillbilly Mud Club: check the opposite riverbank."
+ },
+ {
+  "id": "smuggler-caracara",
+  "name": "Smuggler Caracara",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "North Port Gellhorn: find the pickup at Brooks Boatworks."
+ },
+ {
+  "id": "tactical-caddy",
+  "name": "Tactical Caddy",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Moreau: look outside the motel."
+ },
+ {
+  "id": "thicc-esskey",
+  "name": "Thicc Esskey",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Southside: check the convenience-store garage."
+ },
+ {
+  "id": "survivor-riata",
+  "name": "Survivor Riata",
+  "source": "https://www.theclick.gg/gta-6-all-terrain-vehicle-locations/",
+  "group": "All-Terrain",
+  "note": "Ultimate Edition reward: complete Wyman’s Riata restoration requests and collect it from the scrapyard."
+ }
+]

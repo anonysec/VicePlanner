@@ -1,0 +1,598 @@
+{
+  "7319": {
+    "steps": [
+      "Read a Skunk Ape flyer, such as the one at Skeeter’s bar in Hamlet, then call Kirk from your phone contacts.",
+      "Meet Kirk near Pelican River at night. If necessary, sleep to pass time; bring out your flashlight from the weapon wheel.",
+      "Follow Kirk and the drone into the woods. At the search area, examine the feeding site near the middle and the claw marks on a tree east of the center.",
+      "Chase Mr. Mangrove to the edge of the woods; inspect and zoom in on the carved tree effigy.",
+      "Run back to Kirk’s truck, marked on the minimap. GTABase reports the boar knocks you down near the truck and Kirk intervenes; the reward is $1,000."
+    ]
+  },
+  "7320": {
+    "steps": [
+      "Complete Skunk Apeology 101 and continue other activities until Kirk texts. GTABase notes the message can take a while.",
+      "Go to the marked Pelican Valley swamp search area and inspect three carved tree effigies, in any order.",
+      "The mission completes when you inspect the third. Use the linked GTABase source map if you need help locating them; GTABase reports extra or possibly randomized effigies."
+    ]
+  },
+  "7321": {
+    "steps": [
+      "After Search for Tree Effigies, wait several in-game days for Kirk’s text. Meet him at Cottonmouth Lake at night as either protagonist.",
+      "Board the helicopter and use the tranquilizer rifle while Kirk tracks Mr. Mangrove. GTABase says he escapes to the shack whether or not you hit him.",
+      "On foot, enter the shack on the right of the search area and pick up Mr. Mangrove.",
+      "As the frog, eat flies above the dead boar, under a lantern on the way to the docks, then by the carcass beneath the docks. As the fly, head east and land on Kirk’s marked helicopter.",
+      "Choose whether to shoot Mr. Mangrove, shoot Kirk, or shoot neither. GTABase reports all choices complete the mission; shooting Mr. Mangrove pays $10,000, while the other outcomes have no cash reward. The source lists the Mister Mangrove Laird 350 as an unlock."
+    ],
+    "cautions": {
+      "4": "CHOICE: The outcome changes the ending and cash reward. Consider a separate save before choosing if you want to revisit the alternatives."
+    }
+  },
+  "8353": {
+    "steps": [
+      "As Jason, complete Island Dreams. Kenton marks the first two treasure dive sites with purple chest icons.",
+      "Take a boat equipped with scuba gear to a marked site. Equip the gear and dive to the wreck.",
+      "Use the metal detector from the weapon wheel and scan for a signal. When a yellow chest icon appears, swim close and follow the dig prompt; some chests must first be pried from the seabed.",
+      "Collect the treasures at each marked site and sell them to Kenton. Hover over the purple icon to check the site count; GTABase also points to Progress → Contacts → Kenton Rees → Shipwrecks Cleared.",
+      "After the first sites, continue playing until Kenton calls you back for Check in with Kenton and marks three more. After Maritime Disputes, he marks the last two. The source reports seven sites and 41 treasures in this questline; consult its map for individual treasures."
+    ],
+    "cautions": {
+      "3": "A treasure site is not the same as an underwater discovery. GTABase reports five of seven Kenton sets count toward 100% completion; the full questline has seven."
+    }
+  },
+  "8315": {
+    "steps": [
+      "Choose the protagonist you want to receive the reported stamina boost: GTABase says only the character who completes the mission gets it.",
+      "Scan a ‘Stop, Don’t Flush!’ poster in a public restroom with WAiNK, then reply TRUTH to the message. GTABase lists examples on Corsair Key, at the Watson Bay campground, and at Nine1Nine in Salton. Remember the message code 00-00-02.",
+      "At night, meet the man in a booth at Frank’s Waffles in Tequesta and choose the code response. Wait for Dr. Merle, then drive his van while following his spoken directions to the treatment plant on Gloriana Key.",
+      "Keep watch as he opens the gate; warn him if a van approaches. If challenged, GTABase suggests Defuse. Inside the compound, play along with the workers and use the smaller side door.",
+      "Climb to the control panel. Press the middle and bottom buttons until the three lights are green, then use the large lever and follow the opened staircase.",
+      "At the chamber, use the red button for Dr. Merle, then enter the chamber yourself. GTABase reports that you wake at your safehouse with increased maximum stamina."
+    ],
+    "cautions": {
+      "0": "CHARACTER CHOICE: The source says the permanent stamina increase applies only to the protagonist who completes this mission."
+    }
+  },
+  "8316": {
+    "steps": [
+      "First visit Freddie’s fenced compound north of Lake Leonida. On the east side, use the loader to move the orange container and reveal a tunnel into the compound.",
+      "On the first visit, use Focus to spot mines, avoid or shoot them from a distance, and shoot the explosive drones near the bunker. Approach the bunker, then wait a few in-game days for Freddie’s text.",
+      "Return with an automatic weapon if available. The original tunnel is sealed: climb to the first level of the northeast water tower and jump onto the building roof to get past the fence.",
+      "Carefully clear mines and the two reported waves of drones, then interact with the bunker door. Follow Freddie on the tour.",
+      "Choose whether to stay or leave when the hurricane warning appears. GTABase says both choices finish the mission and pay $5,000; it reports staying affects the partner relationship, while leaving lets you see the storm immediately."
+    ],
+    "cautions": {
+      "4": "CHOICE: GTABase reports a relationship consequence if you stay. Consider a separate save before deciding."
+    }
+  },
+  "7357": {
+    "steps": [
+      "Read Kyle’s flyer outside the Starlet Motel reception; the mission appears on the map.",
+      "Go to the airstrip east of the motel and accept Kyle’s crop-dusting job.",
+      "Take off, select Spray Chemicals from the weapon wheel, and spray the field Kyle marks.",
+      "Land at the airstrip, park the plane and speak to Kyle. GTABase reports a $400 reward."
+    ]
+  },
+  "7358": {
+    "steps": [
+      "After Check Out McKittrick Farm, wait for Kyle’s text, then visit the marked Leonard County compound. Talk to the woman at the gate.",
+      "Find the guarded white van at the far end and speak with the gang. GTABase reports you can negotiate the $5,000 chemical price down to $3,000.",
+      "Drive the van to Kyle’s farm and park it in the barn. GTABase reports that eating the offered strawberry permanently increases the current character’s maximum stamina."
+    ],
+    "cautions": {
+      "2": "CHARACTER REWARD: The source describes a permanent stamina increase for the character who eats the strawberry. Choose your protagonist before completing the mission."
+    }
+  },
+  "7402": {
+    "steps": [
+      "Complete Collect Chemicals for Kyle and wait for his follow-up text. GTABase says the delay can last until roughly the middle of Chapter 3.",
+      "Return to McKittrick Farm and investigate. The police have sealed it off; GTABase reports your actions determine which of two endings occurs. Open the source before deciding."
+    ],
+    "cautions": {
+      "1": "CHOICE: There are two reported endings. Consult the source and consider a separate save before you proceed."
+    }
+  },
+  "7364": {
+    "steps": [
+      "After Coffee Break, wait for Bret’s text. Go alone as Jason to Bret’s marked cabin in northern Lummox County.",
+      "Take Bret’s truck to the hunting spot and use Focus to follow the scent trail. Study the deer through the rifle or binoculars.",
+      "Shoot the deer with the hunting rifle. GTABase recommends a single head or heart shot to preserve carcass quality.",
+      "Load the deer into Bret’s truck, drive back to the cabin and carry it into the processing area. Bret’s hunting jobs follow later."
+    ]
+  },
+  "7401": {
+    "steps": [
+      "After Join a Street Race, wait for the mission to appear and meet Yago at his Little Cuba restaurant as Jason.",
+      "Drive to the mod shop. GTABase says Yago pays: choose Pro Builds → Full Kits → Custom Street Racing Build, then Performance → Boost → Nitrous Boost.",
+      "Drive to the marked race meet, park and follow Yago. Complete the race, escape the police and go to the meetup in north Vice City."
+    ]
+  },
+  "7406": {
+    "steps": [
+      "Complete Bumper to Bumper and Race Against Yago, then wait for Yago’s message. As Jason, start at the back of El Rincon Notorio in Little Cuba.",
+      "Drive to the meeting in West Vice City and follow Yago and Manuel. When fighting starts, pick up the dropped bag and protect Yago as you return to the car.",
+      "Follow Yago to the wreck. Choose whether to try to pull the door off or leave him; GTABase reports leaving adds a Ruthless Criminal Profile mark.",
+      "Afterwards, sell the bag to a fence. GTABase lists Yago’s Elegy as a vehicle reward; use a garage or sell it if desired."
+    ],
+    "cautions": {
+      "2": "CHOICE: GTABase reports your choice affects the Criminal Profile. Consider a separate save; the linked source explains the story outcome."
+    }
+  },
+  "7465": {
+    "steps": [
+      "As Lucia, wait for Andy’s Chapter 3 call and visit her new house in Belville. GTABase describes three visits with calls or texts between them.",
+      "Collect the welcome kit on the kitchen counter and deliver the first package to the backyard table in Waning Sands.",
+      "When Andy calls again, photograph her in the living room and deliver the next package to the North Vice City market stall.",
+      "For the third visit, pick up the package in Andy’s garage. GTABase reports a collectible magazine beside it; read it before leaving if wanted.",
+      "Drive to the marked Ambrosia house, knock, and place the package in the garage when it opens."
+    ],
+    "cautions": {
+      "3": "POTENTIALLY EASY TO MISS: A magazine is reportedly next to the garage package. Check its title and your in-game collection before leaving."
+    }
+  },
+  "7466": {
+    "steps": [
+      "After Climbing the Cellerichain, wait for Andy’s call while playing as Lucia.",
+      "Open BuckMe and send Andy the $5,000 initiation fee. Continue playing until she contacts you about Peach!"
+    ]
+  },
+  "7467": {
+    "steps": [
+      "After paying the fee, wait for Andy’s text as Lucia. Go to the Belville marker and use the bench to make her appear.",
+      "Follow Andy around the grounds. In the yoga room, go through the white side door and use the clothes box to begin initiation.",
+      "Ride with Andy to Cecilia’s mansion. Enter alone, sit on the lobby sofa and complete the conversation.",
+      "Go back outside and rejoin Andy. Continue playing until the next contact."
+    ]
+  },
+  "7468": {
+    "steps": [
+      "After Peach!, play as Lucia until Cecilia contacts you. Go to the North Vice City marker and find the van.",
+      "Deal with the two people beside the van, get in and drive to the Belville warehouse. Stop in the yellow bay; GTABase reports an $1,800 payment."
+    ]
+  },
+  "7469": {
+    "steps": [
+      "After Read the Label, wait for Cecilia’s request and go to the warehouse as Lucia. Follow Felix upstairs.",
+      "Protect Andy and fight through the attackers to get out of the building.",
+      "Drive to Cecilia’s mansion. From the lobby use the right-hand door, go upstairs and enter the room at the end of the corridor; be ready for Cecilia to attack.",
+      "Finish the scene. GTABase reports the initiation fee is returned and the Road to Rehabilitation trophy unlocks."
+    ]
+  },
+  "8352": {
+    "steps": [
+      "From Chapter 3, look around Miramar Drive in Crosstown at night for police surrounding Chase in a fox costume. GTABase gives an approximate window of 9 PM to 4 AM.",
+      "Approach and promptly choose Offer Ride. PowerPyx says approaching then waiting too long can permanently fail the encounter; it reports that ignoring it from a distance may allow it to return.",
+      "Follow Chase’s directions to the parking garage; GTABase says entering it clears the wanted level. Take the van and drive the group to Starfish Island.",
+      "At the hideout choose a reward. GTABase lists the unique Furry DW-9 or $15,000; PowerPyx says the cash amount varies with progress. GTABase reports not choosing defaults to the gun."
+    ],
+    "cautions": {
+      "1": "TIME-SENSITIVE: PowerPyx says approaching Chase and then waiting too long can permanently fail the encounter; an ignored encounter may reappear.",
+      "3": "REWARD CHOICE: Consider a separate save before choosing the gun or cash."
+    }
+  },
+  "8322": {
+    "steps": [
+      "After Catching a Whale, wait for the invitation and go to Neo Paloma Apartments in Tequesta. Meet the engineers near the elevators.",
+      "Follow the engineer through the party and, after the helicopter ride, follow Papa up the ramp.",
+      "If selling DacityCoin, check the app before getting on the bike. GTABase reports a peak around $5.05 per coin at the ramp; check the in-game price.",
+      "Boost the motorcycle toward the rooftop pool. Fight your way to the opposite building and use the elevator to reach the street.",
+      "Lose the police, then call Papa to finish."
+    ],
+    "cautions": {
+      "2": "MONEY: The source recommends selling before boarding the bike. Its quoted price is an approximate reported value, not a guarantee."
+    }
+  },
+  "7477": {
+    "steps": [
+      "As Jason, answer Pete’s Chapter 4 call and go to Sundown Private Airfield.",
+      "Enter the hangar’s back room through the red door. Take Pete’s unique KZ-59 rifle from the table and open the safe with code 3718.",
+      "Board Pete’s plane, fly over the three marked drop points and release a package at each.",
+      "Land at the indicated airstrip south of Port Gellhorn and taxi to the hangar. GTABase reports a $12,000 payment."
+    ],
+    "cautions": {
+      "1": "UNIQUE WEAPON: GTABase reports Pete’s KZ-59 rifle is on the table in the hangar back room; collect it before leaving."
+    }
+  },
+  "7478": {
+    "steps": [
+      "After Passing the Torch, wait for Pete’s text and collect the seaplane at the Port Gellhorn airstrip.",
+      "Land on the water beside the supplier to load up. GTABase reports roughly two in-game hours for the seven deliveries.",
+      "Release one package at each drop. Fly low and avoid the Coast Guard’s red circles, then return and park the plane at the hangar."
+    ],
+    "cautions": {
+      "1": "TIMED: GTABase reports roughly two in-game hours for the run; check the in-game objective and avoid unnecessary delays."
+    }
+  },
+  "7479": {
+    "steps": [
+      "After Backseat Pilot, wait for Pete’s message and begin the Southpoint run.",
+      "Land at the supplier’s field in Mariana County. When the shootout starts, grab the bag, return to the plane and take off.",
+      "Deliver all seven packages before 20:00, according to GTABase."
+    ],
+    "cautions": {
+      "2": "TIMED: The source reports a 20:00 deadline; check the objective clock in game."
+    }
+  },
+  "7480": {
+    "steps": [
+      "After Backseat Pilot, wait for Pete’s message and start at the Kelly County airstrip.",
+      "Land the seaplane on the water beside the supplier. Fly the route and deliver all seven packages before 14:00, according to GTABase."
+    ],
+    "cautions": {
+      "1": "TIMED: The source reports a 14:00 deadline; check the objective clock in game."
+    }
+  },
+  "7481": {
+    "steps": [
+      "Complete both previous Pete delivery missions, then wait for his message and go to the marked location in Leonard County.",
+      "Land near the supplier and deliver the seven packages. GTABase reports an 08:00 deadline and identifies this as Pete’s final delivery."
+    ],
+    "cautions": {
+      "1": "TIMED: The source reports an 08:00 deadline; check the objective clock in game."
+    }
+  },
+  "7715": {
+    "steps": [
+      "After delivering all the vehicles Moses requests, wait for his text and go to his Port Gellhorn shop as either character.",
+      "Open the smaller garage beside the main one and collect Moses’ Sultan. GTABase identifies it as a unique vehicle."
+    ]
+  },
+  "7373": {
+    "steps": [
+      "After Dealer’s Choice, wait for Manuel’s group message and go to the race marker in Salton as Jason.",
+      "Rent one of the available cars. GTABase reports the more expensive option has the best stats, and first place pays $3,000.",
+      "Finish the race and speak with Yago. Continue playing for his follow-up missions."
+    ]
+  },
+  "7405": {
+    "steps": [
+      "After Twist Wrist, Smash, Grab, wait for Billy to contact you and go alone, well armed, to the Ocean Beach marker behind the Malibu.",
+      "Follow the crew on the dirt bike through the parking garage and mall to the jewelry store.",
+      "Smash the display cases and open the back-room safe with an explosive, or wait for Billy to obtain its code. GTABase says the code can vary.",
+      "Follow Billy out of the mall on the bike. When the crew brings a van, ride into its back. GTABase reports a $12,000 payout."
+    ]
+  },
+  "7463": {
+    "steps": [
+      "After Mall Rats, wait for Billy’s call and Wyman’s text; reply to Wyman, then go to the Ambrosia police impound.",
+      "Climb the fence and locate the black-and-white police car at the back. Deal with the officers, enter the vehicle and use the button left of the main gate to exit.",
+      "Lose the police. GTABase suggests the railway tunnel north of Ambrosia; then deliver the car to the marked tunnel and walk away."
+    ]
+  },
+  "7464": {
+    "steps": [
+      "After The Impaler, wait for Billy’s text and meet the crew at the Thrillbilly Mud Club. Both protagonists participate.",
+      "Follow Billy to the raceway in the police car, enter the course and ram the racers until control switches to Lucia.",
+      "Ride with Billy, enter the office and empty the already-open safe. Fight the ambush and cover Billy on the way back to the bikes.",
+      "As Jason, drive to the sugar factory, fight upstairs to Lucia, then fight your way out while protecting the crew.",
+      "Escape in a vehicle. GTABase reports $10,000 and The Lone Rider trophy after the finale."
+    ]
+  },
+  "8336": {
+    "steps": [
+      "After around five Wish List deliveries, wait for Randy and go to Leaf Links. Call him and find the Mamba GT in the southern mansion’s driveway.",
+      "Enter the guarded house carefully. GTABase says the key cloner will not work: look for the real key in a red tray behind the living-room couch.",
+      "Take the car to Leonida Auto World. GTABase reports that this unlocks registering and selling cars with Advanced Trackers."
+    ]
+  },
+  "8337": {
+    "steps": [
+      "Finish Randy’s Wish List and Dale Mamba, then wait for Randy’s call. Take a ferry, boat or helicopter to Dalton Island and call him from the club.",
+      "Find the Thrax near the Spa Splendido entrance on the club’s west side. GTABase recommends dealing quietly with the nearest security before entering the car.",
+      "Drive to the north-side ferry. If detected, get aboard quickly, lose the police after disembarking and deliver the car to the marked garage."
+    ]
+  },
+  "8338": {
+    "steps": [
+      "After Mansion Thrax and the other Randy requirements, wait for his message and meet him at the Balsero showroom.",
+      "Choose the Mamba GT or Thrax and follow Randy. GTABase says speed is handled automatically, but you still need to steer.",
+      "When the convoy is attacked, fire on the pursuing vehicles as your partner. Continue to the port to finish the export."
+    ]
+  },
+  "8339": {
+    "steps": [
+      "After Delivery Day, wait for Randy’s call and go to the marked Balsero garage.",
+      "Enter and collect the Tempesta. GTABase also reports a one-space Domestic Timbers garage reward."
+    ]
+  },
+  "8419": {
+    "steps": [
+      "After Spin On This, visit the purple marker at Tyrone’s place as Jason.",
+      "Collect Tyrone’s W-10, the unique gold-plated SMG listed by GTABase."
+    ]
+  },
+  "8310": {
+    "steps": [
+      "Read the stunt-show poster in the Bayside Apartment lobby, then go to the park at the south end of Ocean Beach and speak to the stuntman.",
+      "At the far end of the track interact with the canister by the ramp. Return to the bike and use the prompt to light the fuse.",
+      "Talk to the AudaCity engineer and provide your details. GTABase says Trial by Tire follows after several in-game days."
+    ]
+  },
+  "8318": {
+    "steps": [
+      "After The Unknown Stuntman, wait for the crew and meet the engineer at the La Perle parking garage. GTABase says to use the same protagonist as the first mission.",
+      "Ride the bike through the lower-floor markers while avoiding the pink boxes, then return to the engineer.",
+      "On the roof, use the jumps to build the required x50 multiplier within the timer. Return to the engineer, hit the large ramp at speed and swim back after landing."
+    ]
+  },
+  "8319": {
+    "steps": [
+      "After Trial by Tire, wait for Papa’s message. GTABase says both Jason and Lucia are needed; arrange a hangout first if they are apart. Take the Peacock Bay Condominiums elevator to the roof.",
+      "Follow the group to the helipad. Board while the pilot is distracted, wait for the others and fly to the high-altitude marker above Catalan Key.",
+      "Jump when instructed, open the parachute on Papa’s call and follow him into the stadium. Film his jump from the ground below the purple awning.",
+      "Pick Papa up, put him in the Sandking and drive to the marked medical center. GTABase reports the custom Sandking can be kept or sold; check garage and registration options first."
+    ]
+  },
+  "8320": {
+    "steps": [
+      "After Quit Your Job, Sell Your House, wait for five AudaCity markers. GTABase says to use the bike at each marker rather than nearby ordinary stunt jumps.",
+      "Dalton Island: ride up the back of the gold statue. Leonida Power and Light: take the northbound dirt ramp across the river.",
+      "Ocean Beach parking: take the elevator to the roof and aim for the middle of the alley. St. Vitus: use the parking-garage elevator and approach the northeast ramp roughly northbound.",
+      "Mastadon Sand Mill: promptly take the bike to the northeast dirt ramp, jump through the sign opening and land on the highway.",
+      "After the first five, wait for two more events. Downtown: take the elevator, pick up the parachute, fly through the rings and aim for the plaza circle. VCIA: meet the engineer and chain the boat jumps to the final sign jump."
+    ]
+  },
+  "8321": {
+    "steps": [
+      "Complete all seven AudaCity Stunts, then go to Sundown Airfield after Papa contacts you. Either protagonist may attend.",
+      "Board the plane and follow the landmark objectives in order, waiting for each to update and keeping safe altitude.",
+      "For the beach segment, line up at southern Ocean Beach and fly north, keeping level until told to climb.",
+      "When instructed, jump, open the parachute and steer toward the yacht. GTABase says the launch-party invitation follows about a day later."
+    ]
+  },
+  "8311": {
+    "steps": [
+      "Inspect a Missing Persons poster in Port Gellhorn, such as the one in the Starlet Motel office, to add the tip line to your contacts.",
+      "Go to the abandoned warehouse opposite Moses’ shop. Walk around the right side and crawl in through the opening between two red barrels.",
+      "Use Focus in the dark and inspect the three photographs in the trophy room.",
+      "Investigate the pink car in the junkyard behind the Pay ’n’ Spray, the blue trailer by the northern water tower, and the sunken car near the leaning tree in the pond southwest of town. Examine and report each set of remains.",
+      "After the third report, follow the tip-line lead back toward the trophy room for the separate Missing Persons mission."
+    ]
+  },
+  "8314": {
+    "steps": [
+      "After Gellhorn’s Missing Tourists, return alone to the marked warehouse trophy room. GTABase says bringing the partner prevents the encounter from triggering.",
+      "Crawl through the rear opening, answer the caller and enter the room. When control switches, follow the mine marker near Kalaga Reservoir.",
+      "Use the flashlight and follow the tunnel to the larger room. Interact with the disturbed floor to uncover your partner.",
+      "Follow the kidnapper deeper through the mine; his ambush positions can vary. Defend yourself, then return to your partner and help them out."
+    ],
+    "cautions": {
+      "0": "START CONDITION: GTABase reports the trophy-room encounter does not trigger if both protagonists arrive together."
+    }
+  },
+  "8346": {
+    "steps": [
+      "Late at night, go to the ‘Welcome to the Hellhole’ house one block south of the Port Gellhorn water tower. Enter the open garage.",
+      "Keep the conversation friendly with Dave and Beelzebub; GTABase warns provoking or throwing objects can ruin the encounter. Accept their invitation and get into the van.",
+      "At the camp, follow them to the fire and use the prompt. Fight through the demons and portals using the provided shotgun.",
+      "At the boss, attack the summoned enemies while the health bar is black, then shoot Satan when it turns red. Repeat until he falls.",
+      "Back at the camp, pick up the Hellspawn Comshot 12 beside the throne before leaving. GTABase also reports a permanent maximum-health boost and cosmetic rewards."
+    ],
+    "cautions": {
+      "4": "UNIQUE WEAPON: The source says the shotgun must be picked up at the campsite; do not leave without checking beside the throne."
+    }
+  },
+  "8350": {
+    "steps": [
+      "Reach Hyde Island in northern Lummox County, or follow the alternate encounter described in GTABase. The selected protagonist is captured and loses their gear temporarily.",
+      "Follow lit supply points, use cover and be aware that leaving the island with the collar triggers it. The dog can be identified by its red collar light.",
+      "Use cover and Focus to defeat the dog, then fight the hunter; GTABase recommends close-range shotgun fire and headshots when safe.",
+      "After the announcement, follow the marker to the west boathouse, board the boat and interact with the duffel bag to recover your belongings and the cash prize."
+    ]
+  },
+  "8361": {
+    "steps": [
+      "Find the mysterious package at the construction-site containers on the southeast shore of Lake Tallaloko, north of Millport. GTABase describes this as a hidden, unmarked encounter.",
+      "In the looping container corridors, reach the dead end, pull the wall lever and retrace your route.",
+      "Push through the hanging logs, turn into the pink-lit hallway, then turn into the lit passage in the dark-red section and pass through the half-open door.",
+      "Climb the stacked and floating containers toward the blue-lit opening. GTABase notes that returning to the large room after the tunnel is expected; continue searching for the exit route.",
+      "Follow the EXIT route through the flooded containers and finish the course. Consult the linked source for images if you get turned around."
+    ]
+  },
+  "8360": {
+    "steps": [
+      "After completing a Payday Loans job at least once, ask Yasmani for the new tip at his shop.",
+      "Use the tip to locate and steal the Gold Blammer, then sell it as directed. See the source for the exact property and approach."
+    ]
+  },
+  "8279": {
+    "steps": [
+      "Speak to the Dodos Rising protesters near the freeway in south VCIA, then wait for Noah’s message and meet him at the boat.",
+      "Follow Noah into the facility, quietly deal with guards and photograph the seven monkey cages marked by pink arrows.",
+      "Follow him to the chimp cages and photograph the marked chimps. Continue through the facility, defending against guards when necessary.",
+      "Help Noah deal with the guards, use the forklift to lift the marked cage and follow him back to the dock. Complete the other protest mission and wait for Twin Flames."
+    ]
+  },
+  "8278": {
+    "steps": [
+      "Visit the protest outside the Vice City Oceanarium on Catalan Key, then wait for Rosebud’s text and meet her in the nearby parking lot.",
+      "After nightfall, follow Rosebud over the fence and sneak past guards to the manatee tank. Dive for her crystal; Focus can help locate it.",
+      "Continue to the orca, deal with the workers and drive the truck toward the coastal marker northeast of Key Lento.",
+      "After the release, lose the police. GTABase suggests changing vehicles to make the escape easier."
+    ]
+  },
+  "8280": {
+    "steps": [
+      "Complete both earlier protest missions, wait for Tyler’s text and meet him in Watson Bay. Drive the truck to the fracking site and tell the gate guard you are delivering toilets.",
+      "Set off the fire alarm on the red building near the white door, then return to Tyler at the pipe assembly.",
+      "Follow the black pipe with a red stripe to its valve and turn it. Follow the lower pink pipe to the four-valve bank and turn the second from the left.",
+      "Climb the marked tower route and retract the drill. When Steve is pinned, GTABase reports a choice determines the ending; consult the linked source before deciding, then escape to the marker."
+    ],
+    "cautions": {
+      "3": "CHOICE: The source reports different outcomes at the drill. Consider a separate save before deciding."
+    }
+  },
+  "8281": {
+    "steps": [
+      "After Twin Flames, follow the unknown sender’s message to Emerald Springs and speak with the guard by the entrance sign.",
+      "Follow the green Sprunk signs through the zoo toward the egg. GTABase reports taking it triggers the alarm regardless of approach.",
+      "Deal with the guards, take the egg, force the rear door beside the computer and escape by fan boat to the marked RV.",
+      "After the egg hatches, stop at the fruit stand and buy Sprunk from the green machine. Chase the thief on a dirt bike and recover the bag.",
+      "Visit the PetPep clinic through its alley door in Capri. Fight your way out and lose the pursuing vehicles on the way to the watchtower.",
+      "Clear the attackers with Jason’s help, then climb the spiral stairs as Lucia to finish the strand."
+    ]
+  },
+  "8351": {
+    "steps": [
+      "As Jason, complete Island Dreams, clear at least three of Kenton’s dive sites and see Check in with Kenton. Wait for his call and go to his shop.",
+      "Take the boat toward the marker, board the ship when it stops, equip scuba gear and dive.",
+      "Head south of the marker into the underwater valley, using the metal detector and aircraft debris to locate the plane. Attach lift balloons to the marked crates.",
+      "After the confrontation, use the prompt to obtain a speargun, defeat the divers and re-enter through the hull opening. Pick up the rifle on the left before the stairs.",
+      "Fight along the deck toward Cargo Bay D. At the large D marking, turn left and open the door beside the container. Clear the attackers, reach Kenton and follow him out before the ship sinks."
+    ]
+  },
+  "7461": {
+    "steps": [
+      "After Daily Driver, wait for Moses to send the first vehicle. Either protagonist can take the jobs; GTABase says he sends them one at a time.",
+      "Find and take the vehicle from the current search area, then deliver it to his Port Gellhorn shop. Wait for the next message and repeat for all six.",
+      "The first Yosemite is on Bastion Street and already attached to a tow truck. The Futo is in a guarded lockup at Draper Island Docks; the Hellion is in an Orchard Avenue driveway.",
+      "Continue with the Bandito, Vamos and Nightblade. The individual job clues appear below; after the final delivery, wait for Moses’ gift message."
+    ]
+  },
+  "7462": {
+    "steps": [
+      "As Jason, complete Veteran Hunted, then follow Bret’s texts to his Target Deck jobs.",
+      "Identify the requested species and variant before shooting. GTABase says Bret accepts pristine or good carcasses; studying alone does not count as a delivery.",
+      "Use Focus to follow tracks and choose a weapon suited to the animal. Deliver requested carcasses as instructed; for large animals consult the source’s pickup procedure.",
+      "Complete the 15 decks in order. GTABase reports all 15 count toward 100%; the source-reported target lists appear below."
+    ]
+  },
+  "8495": {
+    "steps": [
+      "Complete Veteran Hunted as Jason and wait for Bret’s rare-animal texts. GTABase describes nine Snapmatic targets, including the final three hunting-deck animals.",
+      "Search the region in each clue, use Focus and a suitable scoped weapon, and aim for a pristine kill. Follow Bret’s delivery or photo-pickup instructions for the specific animal.",
+      "The source places the buck northeast of Grayson, black bear south of Hamlet, golf-course alligator near Leaf Links’ fourth hole, and wild boar near Wild Hog Point’s old radar station.",
+      "The panther, coyote and white fox are also associated with decks 13–15. Open the linked guide for each animal’s full location, equipment and delivery details."
+    ]
+  },
+  "7475": {
+    "steps": [
+      "After destroying enough Kitty Litter labs, meet Tyrone at the diner near Grayson and follow the marker to the motel.",
+      "Take the left stairs to the guarded green door. Quietly deal with the guard and inspect the equipment. Find the trapdoor key on the clerk in reception.",
+      "Open the trapdoor, fight through the lab and place explosives on the two upper-level vats. Defeat the second wave.",
+      "Follow Tyrone through the lower pipe, chase and confront Rocky, then regroup with Tyrone at the diner. Wait for the separate gift marker afterwards."
+    ]
+  },
+  "8420": {
+    "steps": [
+      "After Tyrone’s missions and his gift, look for his Robbery Tips in the map’s Robberies section.",
+      "Follow the tips to collect acid in Little Cuba, ecstasy at the Ocala Court rooftop pool, anabolics from the warehouse containers and cocaine from the Southside upstairs apartment.",
+      "Watch for workers or guards at each site. GTABase reports a fencing pickup contact becomes available after the fourth robbery; verify the call in game."
+    ]
+  },
+  "7476": {
+    "steps": [
+      "Follow Dunk’s robbery tip markers around Kelly County. The source lists stashes at Scattered Pines and Lost Vista trailer parks; search the indicated trailers.",
+      "Take stolen narcotics to Dunk’s trailer if you want to sell them; GTABase says his payout rates are low.",
+      "Check the 247 gas-station tip, and watch for a Starlet Motel lab lead after the Chapter 2 motel stay. Open the source for each tip’s context and exact location."
+    ]
+  },
+  "8348": {
+    "steps": [
+      "Speak with Jose Bermudez at the Friends of Freedom memorial in eastern Downtown and ask about President Russo. Search Jose’s apartment in Little Cuba for clues.",
+      "Travel to Sharktooth Island north of Waning Sands, enter code 010317 at the bunker keypad, restore power and investigate the conference room.",
+      "Inspect the photo, desk and red phone; follow the beeping to the radio and work through the source’s safe clue. Use the linked guide for the complete puzzle solution.",
+      "Find the second hatch in Big Pine, restore power inside and investigate the black site. GTABase reports a tank in the vehicle bay and a Cold War 556 rifle beside a wooden crate; check for both before leaving."
+    ],
+    "cautions": {
+      "3": "UNIQUE REWARDS: Check the vehicle bay and back of the bay for the tank and rifle, as reported by GTABase."
+    }
+  },
+  "8349": {
+    "steps": [
+      "After President Russo’s Bunkers, return to the Big Pine black site. Play the new recording and press the newly available control-room button to begin the loops.",
+      "Follow the exit signs, answer the red phones and examine the changing rooms and clues. Use the clock as directed to switch between time periods.",
+      "At the control-room computer, GTABase lists the password as President Russo 0612. Choose Open Your Eyes, then Find the Source; do not choose Break the Cycle before exploring the lab.",
+      "Inspect the photograph in the ruined lab as directed by the source. Return to the past control room, select Break the Cycle and proceed through the red doors. Consult the source for the remaining puzzle details."
+    ],
+    "cautions": {
+      "2": "PUZZLE ORDER: GTABase says to open the cameras and find the source before selecting Break the Cycle."
+    }
+  },
+  "8317": {
+    "steps": [
+      "From Chapter 2, search Kelly County at night after 10 PM for the unmarked, flickering abandoned car. GTABase reports it can appear in different places.",
+      "Use Focus and a flashlight to follow the trail of clothes. When it ends, look for the blue-white light, help the woman and return to the car.",
+      "Later, sleep as the abducted character. In the dream, crouch-walk slowly past the eggs toward the yellow light and inspect the globe.",
+      "Read the line groups above the keypad in your game; GTABase reports different codes. At the light panel its reported button order is 3-2-4-4-3-2-2-1, numbered left to right. Pull the lever when it turns blue.",
+      "Avoid the harmful middle door. Take milk from the left room and place it in the right-room receptacle.",
+      "Find the facility north of Key Lento near the Shoeless Keys bridge. Enter, use your dream’s keypad code, and repeat the panel and milk sequence. Follow the linked source for the full puzzle and ending."
+    ],
+    "cautions": {
+      "3": "VARIABLE CODE: GTABase reports different keypad codes; read the lines shown in your own game rather than assuming a fixed code."
+    }
+  },
+  "8369": {
+    "steps": [
+      "Look for Scarlet Sun’s unmarked aura-reading stand and rainbow umbrella in Grayson; GTABase says she may set up elsewhere. Either character can meet her.",
+      "Accept the first reading, then continue playing for several in-game days until she texts.",
+      "Return alone to the stand, accept the ritual and sit in the chair. GTABase reports no mission reward."
+    ]
+  },
+  "6917": {
+    "steps": [
+      "GTABase lists Wyman’s collection as an Ultimate Edition feature. After Thrillbillies, collect his Dominator Buggy from the Paradise RV Park garage and wait for his next contact.",
+      "Find the requested rusty wrecks and scan them with WAiNK rather than towing them. GTABase reports several separate scan locations per model.",
+      "For the first Transgressor, scan the wrecks in the trailer park behind McCarthy’s, at the Gellhorn Avenue blue house, and behind Dirt Merchants. When Wyman texts, pay the reported restoration fee and collect it.",
+      "Repeat for the Riata, Mamba GT and Kit Car. Individual scan clues appear below; use the source for screenshots and updates."
+    ],
+    "cautions": {
+      "0": "EDITION REQUIREMENT: GTABase reports this collection requires the Ultimate Edition."
+    }
+  },
+  "7470": {
+    "steps": [
+      "Complete Yasmani’s Jewelry Jobs and Credit Check, then wait for his ATM tip. GTABase says the first three highlighted machines are full for one in-game day, though later jobs remain available.",
+      "Bring a tow truck or winch-equipped vehicle and the Dye Pack Jammer from Credit Check. GTABase points to a winch-equipped flatbed behind Yasmani’s shop.",
+      "Reverse to attach the winch, pull the ATM free and break it by dragging it or using an explosive. Open and collect the cash trays, then escape.",
+      "Fence the marked bills; GTABase reports Yasmani buys them. Check the source for the Casino exception and the complete ATM list."
+    ],
+    "cautions": {
+      "0": "TIME-SENSITIVE TIP: The three reported full ATMs stay full for one in-game day; the source says later work remains available if this tip expires."
+    }
+  },
+  "7471": {
+    "steps": [
+      "Complete Yasmani’s Jewelry Jobs and Credit Check. At his Little Cuba shop, buy the $1,000 payday-loan tip; GTABase says the exact stores can vary.",
+      "At each marked store take the counter cash, then enter the back room and empty the safe. GTABase says both are required for the robbery to count.",
+      "Lose the police and repeat at the second store. If it remains incomplete, inspect its map marker for missing loot, then sell the marked bills to a fence."
+    ]
+  },
+  "7472": {
+    "steps": [
+      "Complete the reported Yasmani payday jobs and That’s Where the Money Is…, then buy the $10,000 security-van tip when ready.",
+      "Find the purple van marker, follow several cars back and do not overtake. GTABase reports an alerted van will not stop at the bank.",
+      "Use a disguise and follow the guard carrying cash inside while the vault is open. Reach the vault, collect what you can and leave before being overwhelmed.",
+      "Lose the police and sell the marked bills to a fence. GTABase notes the loot varies by bank and is reduced by the fence’s cut and tip cost."
+    ],
+    "cautions": {
+      "0": "TIME-SENSITIVE: GTABase says the purchased tip expires, so buy it only when ready to follow the van."
+    }
+  },
+  "7473": {
+    "steps": [
+      "Complete Clonin’ Keys, Makin’ Gs and deliver the Zorrusso to Randy to receive the key cloner and unlock his list.",
+      "Use Randy’s tips or alternate locations to find each requested vehicle; steal and deliver it to him. Either protagonist can do the list, according to GTABase.",
+      "For example, the Infernus ’96 is on the seventh floor of a police impound garage; GTABase lists keypad code 5270 for the south stairwell.",
+      "The list contains 15 cars with different locations. Individual starting clues appear below; use the source for alternate locations and payouts."
+    ]
+  },
+  "8344": {
+    "steps": [
+      "At the Beacon Circle pavilion in Capri, let the local police arrest you to trigger the unmarked encounter; consult the source for its alternative surrender method.",
+      "Wait until the officer takes the gold performer out, repeatedly strike the cage door to escape and hide before the officer returns.",
+      "Take down the officer near the garage, search him for keys, and recover your equipment and the CPD Moreland 850 from the police car’s open trunk.",
+      "Deal with the corrupt officers. GTABase reports a surrendering trainee offers a choice; consult the linked guide before deciding. Free the remaining prisoners and escape by vehicle or boat."
+    ],
+    "cautions": {
+      "3": "CHOICE: The source reports a choice involving the surrendering trainee. Consider a separate save before deciding."
+    }
+  },
+  "7474": {
+    "steps": [
+      "After Tyrone and Here, Kitty Kitty, follow the purple Kitty Litter search areas. GTABase says to look for pink smoke, enter the building and destroy the lab equipment.",
+      "Ask Tyrone or Dook for additional tips, or investigate search areas yourself. Be cautious of guards, fires and cooks who can destroy evidence or ignite the lab.",
+      "For the central Balsero garage, GTABase reports keypad code 1999 on a nearby billboard. Other labs are spread across Balsero, Rockridge, Crosstown, Decor District, Little Cuba, Salton, Tequesta and Vice-Dale.",
+      "After clearing enough labs and gathering information, wait for Spin On This. The reported individual locations and hazards appear below."
+    ]
+  }
+}

@@ -1,0 +1,482 @@
+[
+ {
+  "id": "combat-1",
+  "group": "Combat",
+  "name": "Speed Kills",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "combat-2",
+  "group": "Combat",
+  "name": "Melee Combat",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "combat-3",
+  "group": "Combat",
+  "name": "Explosive Combat",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "combat-4",
+  "group": "Combat",
+  "name": "Headshots",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "combat-5",
+  "group": "Combat",
+  "name": "Drive",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "combat-6",
+  "group": "Combat",
+  "name": "Stealth Sniping",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "combat-7",
+  "group": "Combat",
+  "name": "Incendiary",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "combat-8",
+  "group": "Combat",
+  "name": "Revolver Headshots",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "combat-9",
+  "group": "Combat",
+  "name": "Long",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "combat-10",
+  "group": "Combat",
+  "name": "High Explosive",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "criminal-1",
+  "group": "Criminal",
+  "name": "Mugging",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "criminal-2",
+  "group": "Criminal",
+  "name": "Stick Ups",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "criminal-3",
+  "group": "Criminal",
+  "name": "Carjacking",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "criminal-4",
+  "group": "Criminal",
+  "name": "Mugging Spree",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "criminal-5",
+  "group": "Criminal",
+  "name": "Cop Car Theft",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "criminal-6",
+  "group": "Criminal",
+  "name": "Cop Weapon Theft",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "criminal-7",
+  "group": "Criminal",
+  "name": "Stick Up Spree",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "criminal-8",
+  "group": "Criminal",
+  "name": "Cop Tow",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "criminal-9",
+  "group": "Criminal",
+  "name": "Carjacking Spree",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "criminal-10",
+  "group": "Criminal",
+  "name": "Carjacking Pro",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "exploration-1",
+  "group": "Exploration",
+  "name": "WAiNK Locations",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "exploration-2",
+  "group": "Exploration",
+  "name": "Skyscrapers",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "exploration-3",
+  "group": "Exploration",
+  "name": "Collectible Cards",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "exploration-4",
+  "group": "Exploration",
+  "name": "Encyclopedia",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "exploration-5",
+  "group": "Exploration",
+  "name": "Underwater Discoveries",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "exploration-6",
+  "group": "Exploration",
+  "name": "Rail Tour",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "exploration-7",
+  "group": "Exploration",
+  "name": "Underwater Treasures",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "exploration-8",
+  "group": "Exploration",
+  "name": "Black Hole Wrecks",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "exploration-9",
+  "group": "Exploration",
+  "name": "Road Trip",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "exploration-10",
+  "group": "Exploration",
+  "name": "Helipad Flyovers",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "fitness-1",
+  "group": "Fitness",
+  "name": "Gym Member",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "fitness-2",
+  "group": "Fitness",
+  "name": "Foot Travel",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "fitness-3",
+  "group": "Fitness",
+  "name": "Pro Cyclist",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "fitness-4",
+  "group": "Fitness",
+  "name": "Pro Swimmer",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "fitness-5",
+  "group": "Fitness",
+  "name": "Balanced Workout",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "fitness-6",
+  "group": "Fitness",
+  "name": "Strength Regime",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "fitness-7",
+  "group": "Fitness",
+  "name": "Cardio Regime",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "fitness-8",
+  "group": "Fitness",
+  "name": "Waning Sands Run",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "fitness-9",
+  "group": "Fitness",
+  "name": "Tequesta Swim",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "fitness-10",
+  "group": "Fitness",
+  "name": "Southwind Cycle",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "shopping-1",
+  "group": "Shopping",
+  "name": "Vehicle Modder",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "shopping-2",
+  "group": "Shopping",
+  "name": "Grocery Shopper",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "shopping-3",
+  "group": "Shopping",
+  "name": "Well Armed",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "shopping-4",
+  "group": "Shopping",
+  "name": "Well Groomed",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "shopping-5",
+  "group": "Shopping",
+  "name": "Stylishly Armed",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "shopping-7",
+  "group": "Shopping",
+  "name": "Custom Ride",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "shopping-8",
+  "group": "Shopping",
+  "name": "Heavily Armed",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "shopping-9",
+  "group": "Shopping",
+  "name": "Serious Modder",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "shopping-10",
+  "group": "Shopping",
+  "name": "Nest Egg",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "sports-1",
+  "group": "Sports",
+  "name": "Basketball Rookie",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "sports-2",
+  "group": "Sports",
+  "name": "Golf Rookie",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "sports-3",
+  "group": "Sports",
+  "name": "Basketball Streak",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "sports-4",
+  "group": "Sports",
+  "name": "Pool Streak",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "sports-5",
+  "group": "Sports",
+  "name": "Basketball Tour",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "sports-6",
+  "group": "Sports",
+  "name": "Golf Pro",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "sports-7",
+  "group": "Sports",
+  "name": "Triple Bank",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "sports-8",
+  "group": "Sports",
+  "name": "Basketball Pro",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "sports-9",
+  "group": "Sports",
+  "name": "8",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "sports-10",
+  "group": "Sports",
+  "name": "Double Hole In One",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "survival-1",
+  "group": "Survival",
+  "name": "Alligator Kills",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "survival-2",
+  "group": "Survival",
+  "name": "Big Fish",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "survival-3",
+  "group": "Survival",
+  "name": "Marksman",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "survival-4",
+  "group": "Survival",
+  "name": "Catch of the Day",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "survival-5",
+  "group": "Survival",
+  "name": "Zoologist",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "survival-6",
+  "group": "Survival",
+  "name": "Angler",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "survival-7",
+  "group": "Survival",
+  "name": "Pro Marksman",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "survival-8",
+  "group": "Survival",
+  "name": "Hunting Spree",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "survival-9",
+  "group": "Survival",
+  "name": "Pro Angler",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "survival-10",
+  "group": "Survival",
+  "name": "Legendary Hunter",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "vehicle-1",
+  "group": "Vehicle",
+  "name": "Vehicle Discovery",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "vehicle-2",
+  "group": "Vehicle",
+  "name": "Wheelie",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "vehicle-3",
+  "group": "Vehicle",
+  "name": "Winning Streak",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "vehicle-4",
+  "group": "Vehicle",
+  "name": "Throttled",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "vehicle-5",
+  "group": "Vehicle",
+  "name": "Drawbridge Jump",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "vehicle-6",
+  "group": "Vehicle",
+  "name": "Top Speed",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "vehicle-7",
+  "group": "Vehicle",
+  "name": "Train Landing",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "vehicle-8",
+  "group": "Vehicle",
+  "name": "Oceanarium Jump",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "vehicle-9",
+  "group": "Vehicle",
+  "name": "Rally Winner",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "vehicle-10",
+  "group": "Vehicle",
+  "name": "Train Jump",
+  "source": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "shopping-6",
+  "group": "Shopping",
+  "name": "Well Dressed",
+  "source": "https://allthings.how/gta-6-challenges-list/"
+ }
+]

@@ -1,0 +1,758 @@
+[
+ {
+  "id": "landmark-scan-1",
+  "name": "Old Goliath",
+  "group": "Landmarks",
+  "region": "Kelly County > Ambrosia",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-2",
+  "name": "Vice City Sign",
+  "group": "Landmarks",
+  "region": "West Vice-Dale County > Three Toe Lake",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-3",
+  "name": "Bonanza Giant",
+  "group": "Landmarks",
+  "region": "Lummox County > Bonanza",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-4",
+  "name": "Bobcat Key Experimental Home",
+  "group": "Landmarks",
+  "region": "Mariana County > Bobcat Key",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-5",
+  "name": "Lawton Co. Paper Mill",
+  "group": "Landmarks",
+  "region": "Lummox County > Moreau",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-6",
+  "name": "Farmer Scrumpy’s Apple Orchard",
+  "group": "Landmarks",
+  "region": "Kelly County > Manifest Canyon",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-7",
+  "name": "IAA’s Friends of Freedom",
+  "group": "Landmarks",
+  "region": "Vice City > Downtown",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-8",
+  "name": "Unidentified Building",
+  "group": "Landmarks",
+  "region": "Leonard County > Little Hardin Island",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-9",
+  "name": "Thicc Herbie",
+  "group": "Landmarks",
+  "region": "Mariana County > Abismo Key",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-10",
+  "name": "Riquezas Keys Radome",
+  "group": "Landmarks",
+  "region": "Mariana County > Riquezas Keys",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-11",
+  "name": "Gellhorn Fun Fair",
+  "group": "Landmarks",
+  "region": "Kelly County > Port Gellhorn",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-12",
+  "name": "Downtown Periscope",
+  "group": "Landmarks",
+  "region": "Vice City > Downtown",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-13",
+  "name": "St. Lucia Lighthouse",
+  "group": "Landmarks",
+  "region": "Leonard County > Little Hardin Island",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-14",
+  "name": "Sky Ride",
+  "group": "Landmarks",
+  "region": "South Kelly County > Emerald Springs",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-15",
+  "name": "Pelican Valley Observation Tower",
+  "group": "Landmarks",
+  "region": "Mariana County > Grassrivers",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-16",
+  "name": "Outlaw’s Cabin",
+  "group": "Landmarks",
+  "region": "Lummox County > Moreau",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-17",
+  "name": "Belpoint Lighthouse",
+  "group": "Landmarks",
+  "region": "Mariana County > Belpoint",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-18",
+  "name": "Kalaga Lookout",
+  "group": "Landmarks",
+  "region": "Lummox County > Mount Kalaga Nation Park",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-19",
+  "name": "Grayson Cairns",
+  "group": "Landmarks",
+  "region": "Lummox County > Mount Kalaga National Park",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-20",
+  "name": "Hoffman Observatory",
+  "group": "Landmarks",
+  "region": "Lummox County > North Kelly County",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-21",
+  "name": "Dock Ring",
+  "group": "Landmarks",
+  "region": "Vice City > Downtown",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-22",
+  "name": "Grayson Assembly",
+  "group": "Landmarks",
+  "region": "Lummox County > Grayson",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-23",
+  "name": "Wild Hog Point Radar Base",
+  "group": "Landmarks",
+  "region": "Port Gellhorn > Wild Hog Point",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-24",
+  "name": "Howe Dairy Farm’s Big Udder",
+  "group": "Landmarks",
+  "region": "Kelly County > Emerald Springs",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-25",
+  "name": "Badger R&D Tower",
+  "group": "Landmarks",
+  "region": "Mariana County > Key Lento",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-26",
+  "name": "Aqua Stadium",
+  "group": "Landmarks",
+  "region": "Vice-Dale County > Gloriana Key",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-27",
+  "name": "Tucker’s Citrus Farms Water Tower",
+  "group": "Landmarks",
+  "region": "South Kelly County > Emerald Springs",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-28",
+  "name": "Sahara Arena",
+  "group": "Landmarks",
+  "region": "Vice City > Downtown",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-29",
+  "name": "Fleeca Field",
+  "group": "Landmarks",
+  "region": "Vice City > Rock Rudge",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-30",
+  "name": "Tallaloko Amphitheater",
+  "group": "Landmarks",
+  "region": "East Lumox County > Lake Tallaloko",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "landmark-scan-31",
+  "name": "Courtland Park Stadium",
+  "group": "Landmarks",
+  "region": "Vice-Dale County > Catalan Key",
+  "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-1",
+  "name": "Hovercraft Crash",
+  "group": "Curiosities",
+  "region": "Kelly County > Sandbars",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-2",
+  "name": "Wreck of the Meerwunder",
+  "group": "Curiosities",
+  "region": "Lummox County > Featherstone Islands",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-3",
+  "name": "Anti Sugar Residence",
+  "group": "Curiosities",
+  "region": "Kelly County > Ambrosia",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-4",
+  "name": "Derelict Spy Vessel",
+  "group": "Curiosities",
+  "region": "Mariana County > Permit Keys",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-5",
+  "name": "Camp Moonflower",
+  "group": "Curiosities",
+  "region": "South Kelly County > Emerald River",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-6",
+  "name": "Dead Sharks",
+  "group": "Curiosities",
+  "region": "Mariana County > Wetman Bay",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-7",
+  "name": "Fossilized Prints",
+  "group": "Curiosities",
+  "region": "Lummox County > Moreau",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-8",
+  "name": "Beach Party Site",
+  "group": "Curiosities",
+  "region": "Mariana County > Permit Keys",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-9",
+  "name": "Fairy Lane",
+  "group": "Curiosities",
+  "region": "Lummox County > South West Lummox County",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-10",
+  "name": "Mermaid Display",
+  "group": "Curiosities",
+  "region": "Vice-Dale County > Catalan Key",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-11",
+  "name": "Imperial Spanish Ruins",
+  "group": "Curiosities",
+  "region": "Lummox County > Moreau",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-12",
+  "name": "Intriguing Substance",
+  "group": "Curiosities",
+  "region": "East Lumox County > Lake Tallaloko",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-13",
+  "name": "Halloween House",
+  "group": "Curiosities",
+  "region": "Mariana County > Capri",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-14",
+  "name": "Christmas House",
+  "group": "Curiosities",
+  "region": "Mariana County > Key Lento",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-15",
+  "name": "Dino Golf",
+  "group": "Curiosities",
+  "region": "Kelly County > Frogswater",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-16",
+  "name": "Noflusher Homestead",
+  "group": "Curiosities",
+  "region": "Mariana County > Wetman Bay",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-17",
+  "name": "Deserted Home",
+  "group": "Curiosities",
+  "region": "South Kelly County > Emerald River",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-18",
+  "name": "Lovers Lookout",
+  "group": "Curiosities",
+  "region": "Lummox County > Mount Kalaga National Park",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-19",
+  "name": "Pet Cemetery",
+  "group": "Curiosities",
+  "region": "Lummox County > Grayson",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-20",
+  "name": "Desert Island Piano",
+  "group": "Curiosities",
+  "region": "Mariana County > Shoeless Keys",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-21",
+  "name": "Promotional Sand Vehicles",
+  "group": "Curiosities",
+  "region": "Vice Beach > Ocean Beach",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-22",
+  "name": "Belville Topiary",
+  "group": "Curiosities",
+  "region": "South Leonard County > Belville",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-23",
+  "name": "Abismo Key Carcass",
+  "group": "Curiosities",
+  "region": "Mariana County > Abismo Key",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-24",
+  "name": "Wetman Bay Carcass",
+  "group": "Curiosities",
+  "region": "Mariana County > Wetman Bay",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-25",
+  "name": "Goose Key Carcass",
+  "group": "Curiosities",
+  "region": "Mariana County > Mile Zero Air Station",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-26",
+  "name": "C0-B8 Engine",
+  "group": "Curiosities",
+  "region": "Lummox County > Mac Alister Gold Mine",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-27",
+  "name": "C0-B8 Debris",
+  "group": "Curiosities",
+  "region": "Lummox County > Featherstone Islands",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-28",
+  "name": "C0-B8 Fairing",
+  "group": "Curiosities",
+  "region": "Lummox County > Featherstone Islands",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-29",
+  "name": "Big Entrance",
+  "group": "Curiosities",
+  "region": "Vice Beach > Dalton Island",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-30",
+  "name": "Fingerpost",
+  "group": "Curiosities",
+  "region": "Mariana County > Permit Keys",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-31",
+  "name": "Spaceship House",
+  "group": "Curiosities",
+  "region": "Kelly County > Ambrosia",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-32",
+  "name": "Vibrant Pond",
+  "group": "Curiosities",
+  "region": "Mariana County > Cottonmouth Lake",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-33",
+  "name": "Unidentified Animal Pen (UAP)",
+  "group": "Curiosities",
+  "region": "Mariana County > Watson Bay",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-34",
+  "name": "Selkie Hole",
+  "group": "Curiosities",
+  "region": "South Kelly County > Emerald Springs",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "curiosities-scan-35",
+  "name": "Plunge Masters Deep Sea Chalet",
+  "group": "Curiosities",
+  "region": "Mariana County > Key Lento",
+  "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-1",
+  "name": "Leonida Snow",
+  "group": "Sculptures",
+  "region": "Vice City > Downtown",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-2",
+  "name": "Gimme All Your Oil",
+  "group": "Sculptures",
+  "region": "Vice City > Decor District",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-3",
+  "name": "Flam Gummies",
+  "group": "Sculptures",
+  "region": "Vice City > Panos Plaza",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-4",
+  "name": "Grassrivers Visitor Center Statue",
+  "group": "Sculptures",
+  "region": "Mariana County > Shoeless Keys",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-5",
+  "name": "Junkyard T-Rex",
+  "group": "Sculptures",
+  "region": "Lummox County > Tallaloko",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-6",
+  "name": "Fatal Incursion Plaque",
+  "group": "Sculptures",
+  "region": "Mariana County > Key Lento",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-7",
+  "name": "Triangler Sculpture",
+  "group": "Sculptures",
+  "region": "Mariana County > Corsair Key",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-8",
+  "name": "Chariot to Valhalla",
+  "group": "Sculptures",
+  "region": "Lummox County > South West Lummox County",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-9",
+  "name": "Monument of Leonida",
+  "group": "Sculptures",
+  "region": "Kelly County > Port Gellhorn",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-10",
+  "name": "Mother Rushwood",
+  "group": "Sculptures",
+  "region": "Lumox County > Millport",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-11",
+  "name": "Large Lure",
+  "group": "Sculptures",
+  "region": "Vice Beach > Ocean Beach",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-12",
+  "name": "Catalan Blvd Garden",
+  "group": "Sculptures",
+  "region": "Vice City > Bayside",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-13",
+  "name": "Colossus",
+  "group": "Sculptures",
+  "region": "Vice City > Peacock Bay",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-14",
+  "name": "Blanco Memorial",
+  "group": "Sculptures",
+  "region": "Vice Beach > Salton Memorial Island",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-15",
+  "name": "Buckskin Swamp Totem",
+  "group": "Sculptures",
+  "region": "South Kelly County > Buckskin Swamp",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-16",
+  "name": "Pixel Fountain",
+  "group": "Sculptures",
+  "region": "Vice City > Tequesta",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-17",
+  "name": "Thrillbilly Mascot",
+  "group": "Sculptures",
+  "region": "Kelly County > Frogswater",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-18",
+  "name": "The Grand Turkey of Capri",
+  "group": "Sculptures",
+  "region": "Mariana County > Capri",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-19",
+  "name": "Neptune Rises",
+  "group": "Sculptures",
+  "region": "Vice Beach > Washington Beach",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-20",
+  "name": "Vice Museum of Art Sculpture",
+  "group": "Sculptures",
+  "region": "Vice Beach > Washington Beach",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-21",
+  "name": "The Wonder Whale",
+  "group": "Sculptures",
+  "region": "Mariana County > Key Lento",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-22",
+  "name": "Princes Robot Bubblegum Statue",
+  "group": "Sculptures",
+  "region": "Vice Beach > Washington Beach",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "sculptures-scan-23",
+  "name": "Monument of Leonidan Supremacy",
+  "group": "Sculptures",
+  "region": "Kelly County > Manifest Canyon",
+  "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+ },
+ {
+  "id": "peewees-billboard-1",
+  "name": "Peewees billboard #1",
+  "group": "Peewees billboards",
+  "region": "Mariana County Billboard",
+  "source": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+ },
+ {
+  "id": "peewees-billboard-2",
+  "name": "Peewees billboard #2",
+  "group": "Peewees billboards",
+  "region": "Vice-Dale Billboard",
+  "source": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+ },
+ {
+  "id": "peewees-billboard-3",
+  "name": "Peewees billboard #3",
+  "group": "Peewees billboards",
+  "region": "Leonard County Billboard",
+  "source": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+ },
+ {
+  "id": "peewees-billboard-4",
+  "name": "Peewees billboard #4",
+  "group": "Peewees billboards",
+  "region": "Lummox County Billboard",
+  "source": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-1",
+  "name": "No Flusher tag #1",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-2",
+  "name": "No Flusher tag #2",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-3",
+  "name": "No Flusher tag #3",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-4",
+  "name": "No Flusher tag #4",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-5",
+  "name": "No Flusher tag #5",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-6",
+  "name": "No Flusher tag #6",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-7",
+  "name": "No Flusher tag #7",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-8",
+  "name": "No Flusher tag #8",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-9",
+  "name": "No Flusher tag #9",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-10",
+  "name": "No Flusher tag #10",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-11",
+  "name": "No Flusher tag #11",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-12",
+  "name": "No Flusher tag #12",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-13",
+  "name": "No Flusher tag #13",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-14",
+  "name": "No Flusher tag #14",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ },
+ {
+  "id": "no-flusher-tag-utility-markings-15",
+  "name": "No Flusher tag #15",
+  "group": "No Flusher tags",
+  "region": "Number follows the linked source guide; consult its map screenshots.",
+  "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+ }
+]

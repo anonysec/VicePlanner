@@ -1,0 +1,1030 @@
+{
+  "6644": {
+    "steps": [
+      "Talk with the other inmates and follow the guard.",
+      "Complete the payday loan robbery, evade the police and return to the coffee shop."
+    ]
+  },
+  "7285": {
+    "steps": [
+      "Follow the aircraft with Cal and retrieve the dropped packages.",
+      "Watch the swamp deal, search the camp and free Donnie in the shack.",
+      "Reach the plane, escape and take Cal home; continue to Jason’s house."
+    ]
+  },
+  "7286": {
+    "steps": [
+      "Visit Ammu-Nation and speak with Andrew.",
+      "Purchase a long gun and survive the Kingfishers ambush."
+    ]
+  },
+  "7289": {
+    "steps": [
+      "Meet Cal and drive to the Hamlet impound.",
+      "Locate the Phoenix, escape the police and take it for a respray.",
+      "Deliver the car and follow the appearance-change objective."
+    ]
+  },
+  "7287": {
+    "steps": [
+      "Speak to the gift shop clerk and enter the hidden lab.",
+      "Collect the acid, call Brian and take it to his lockup."
+    ]
+  },
+  "7290": {
+    "steps": [
+      "Meet Mandy and follow her inside.",
+      "Get the plunger from the bathroom and repair the kitchen sink.",
+      "Before leaving, pick up the box of Macizo Cigars Mandy throws outside."
+    ],
+    "cautions": {
+      "2": "MISSABLE PICKUP · Collect the cigar box before leaving Mandy’s house."
+    }
+  },
+  "7288": {
+    "steps": [
+      "Drive the Ganado to Coastal Auto Care and speak to Joey.",
+      "Repair the engine and choose a respray."
+    ]
+  },
+  "7291": {
+    "steps": [
+      "Speak with Shirley near Jason’s house.",
+      "Ask the liquor-store clerk for her rum and bring it back to her."
+    ],
+    "cautions": {
+      "0": "CHAPTER 1 ONLY · Complete this errand before advancing out of the chapter."
+    }
+  },
+  "7292": {
+    "steps": [
+      "Wait for Shirley’s follow-up and speak to her again.",
+      "Take Peggy’s scooter and deliver it to Shirley."
+    ],
+    "cautions": {
+      "0": "CHAPTER 1 ONLY · This follow-up may not appear immediately after the rum errand."
+    }
+  },
+  "7293": {
+    "steps": [
+      "Meet Brian, then pick up Cal.",
+      "Locate and chase Arnold, then make your choice about him."
+    ],
+    "cautions": {
+      "1": "CHOICE · Consider a manual save before deciding Arnold’s fate."
+    }
+  },
+  "7294": {
+    "steps": [
+      "Meet Kenton and travel to the dive site.",
+      "Escort the bachelor party through the trench and search around the wreck.",
+      "Help Dobbs and escort the group back to the boat."
+    ]
+  },
+  "7295": {
+    "steps": [
+      "Get Jason’s house ready for Lucia and move the furniture with Cal.",
+      "Play the games with Cal and complete the preparations."
+    ],
+    "cautions": {
+      "0": "BEFORE COMING HOME · Optional preparation errands, including Lucia’s necklace, are available around this part of the story."
+    }
+  },
+  "7296": {
+    "steps": [
+      "Buy the groceries and take them back to Jason’s house."
+    ]
+  },
+  "7297": {
+    "steps": [
+      "Order flowers for Lucia before she arrives home."
+    ]
+  },
+  "7298": {
+    "steps": [
+      "Visit The Siren’s Chest in southwest Key Lento.",
+      "Purchase the custom Tomas necklace for Lucia."
+    ],
+    "cautions": {
+      "0": "OPTIONAL GIFT · Complete before Coming Home; the listed price is $475."
+    }
+  },
+  "7299": {
+    "steps": [
+      "Visit Barnacle Beauties and choose a haircut or beard trim."
+    ]
+  },
+  "7300": {
+    "steps": [
+      "Answer Andy’s call and meet her at Manatee’s Rest.",
+      "Follow Andy and pick up Lucia’s clothes."
+    ]
+  },
+  "7713": {
+    "steps": [
+      "Accept Cal’s fishing challenge and get a boat.",
+      "Anchor, fish for the required catch and send it to Cal."
+    ]
+  },
+  "7301": {
+    "steps": [
+      "Prepare for Lucia’s release and wait for her call.",
+      "Pick her up at the prison and celebrate with friends at the Rusty Anchor.",
+      "Follow the evening’s objectives and escape the police."
+    ],
+    "cautions": {
+      "0": "CHECK FIRST · Complete the optional homecoming errands you want, including the necklace, before this mission."
+    }
+  },
+  "7302": {
+    "steps": [
+      "Follow the package signal and examine the drop.",
+      "Search the shack for the cocaine and deliver it to Donnie’s trailer."
+    ]
+  },
+  "7303": {
+    "steps": [
+      "Meet Lucia at the Fleeca bank and ask about opening an account.",
+      "Open BuckMe and follow the Family Savings introduction."
+    ]
+  },
+  "7304": {
+    "steps": [
+      "Meet Brian at the marina and help clean the boat.",
+      "Fly to Bobcat Bay, handle the smugglers and make the drops.",
+      "Return home when directed."
+    ],
+    "cautions": {
+      "2": "NEXT MORNING · Look for Lucia in Jason’s kitchen if you want the optional balcony meditation scene."
+    }
+  },
+  "7753": {
+    "steps": [
+      "The morning after Down to Earth, talk to Lucia in Jason’s kitchen.",
+      "Follow her to the balcony and accept the meditation."
+    ],
+    "cautions": {
+      "0": "MISSABLE SCENE · GTABase identifies this specific encounter as Chapter 1 only."
+    }
+  },
+  "7307": {
+    "steps": [
+      "Use the signals to locate the four search areas.",
+      "Look in the recreation area, burned houses, Pelican Valley and Thorpe Adventures."
+    ]
+  },
+  "7305": {
+    "steps": [
+      "Find an ATM and deposit cash into the BuckMe checking account."
+    ]
+  },
+  "7306": {
+    "steps": [
+      "Add money to Family Savings and review the next savings goal and perks."
+    ]
+  },
+  "7308": {
+    "steps": [
+      "Meet Kat and Mattia at the Rusty Anchor and take the boat to the yacht.",
+      "Race the jet skis and complete the champagne activity.",
+      "While looking for Mattia, speak to the couple near the middle-deck stairs for Lucia’s sunglasses.",
+      "Follow Mattia to the motel and nightclub; finish the evening’s objectives."
+    ],
+    "cautions": {
+      "2": "MISSABLE CLOTHING · Get the sunglasses from the couple before moving on to Mattia."
+    }
+  },
+  "7309": {
+    "steps": [
+      "Answer Lucia’s call and accept the pickup.",
+      "Pick her up and drive her home."
+    ],
+    "cautions": {
+      "0": "TIME-SENSITIVE · The linked guide describes a 4 p.m. pickup window; respond promptly."
+    }
+  },
+  "7310": {
+    "steps": [
+      "Meet Brian in Southwind and take off toward Pilot Pete.",
+      "Observe the deal, rescue Donnie and hold off the attackers while escaping."
+    ]
+  },
+  "7311": {
+    "steps": [
+      "Help assemble the coffee table and collect its glass top."
+    ]
+  },
+  "7706": {
+    "steps": [
+      "After Day Release, respond to Cal’s text and visit the Rusty Anchor before meeting Brian.",
+      "Find Cal at the back. Drinking is optional; follow him inside when he calls.",
+      "Agree to give Cal a ride, help him up and into the passenger seat.",
+      "Drive him home and help him up the stairs.",
+      "After his separate prize text, return to the bar. Find the Merch prompt near the shirt display, then select the white shirt and cap separately."
+    ],
+    "cautions": {
+      "0": "MISSABLE ENCOUNTER · Go before meeting Brian; guides differ about whether a later opportunity exists.",
+      "2": "REWARD WARNING · Refusing the ride twice or leaving Cal behind ends the encounter without the reward."
+    }
+  },
+  "7312": {
+    "steps": [
+      "After checking Cal’s invitation, meet Brian and head toward the Kingfishers’ camp.",
+      "Inspect the pig pen, escape with Brian and rescue Lori."
+    ],
+    "cautions": {
+      "0": "DO FIRST · Visit Cal at the Rusty Anchor before meeting Brian if you want the missable Ring the Bell! encounter."
+    }
+  },
+  "7313": {
+    "steps": [
+      "At Donnie’s trailer, collect his bag and pack his belongings. Search the bathroom shelf for his aviator sunglasses before leaving.",
+      "After the confrontation, open the trunk of Donnie’s car and collect his H&L .38 revolver.",
+      "Drive out of Key Lento and dispose of the car as directed."
+    ],
+    "cautions": {
+      "0": "MISSABLE ACCESSORY · Grab Donnie’s aviators inside the trailer; pick them up again if knocked off.",
+      "1": "MISSABLE WEAPON · Take the revolver before destroying the car."
+    }
+  },
+  "7314": {
+    "steps": [
+      "Get a boat and head to the underwater search area.",
+      "Retrieve the cocaine and deliver it for sale before advancing the chapter, as a precaution."
+    ]
+  },
+  "7315": {
+    "steps": [
+      "Buy a six-pack and visit Cal.",
+      "Go fishing, grill the catch and take Lucia home."
+    ],
+    "cautions": {
+      "0": "CHAPTER FINALE SOON · Make a separate save and check unfinished Chapter 1 content before starting Tourist Trap."
+    }
+  },
+  "7316": {
+    "steps": [
+      "Accept Mattia’s job and retrieve the bag from the locker.",
+      "Return to the car, follow the officer and recover the bag.",
+      "Escape with Jason and reach open water."
+    ],
+    "cautions": {
+      "0": "POINT OF NO RETURN · Make a manual save and finish free-roam Chapter 1 errands before starting."
+    }
+  },
+  "7317": {
+    "steps": [
+      "As Lucia, return for Jason’s stash.",
+      "Call Andy for pickup and reach her car without being spotted if you want her jacket.",
+      "Complete the escape."
+    ],
+    "cautions": {
+      "1": "MISSABLE JACKET · IGN links Andy’s jacket to calling her and reaching the car undetected."
+    }
+  },
+  "7318": {
+    "steps": [
+      "Find Jason’s hospital room.",
+      "Defend yourself, reach the gun and protect the ambulance during the escape."
+    ]
+  },
+  "7338": {
+    "steps": [
+      "Wake up at the Starlet Motel and examine the bag.",
+      "Continue the marked motel objectives."
+    ]
+  },
+  "7347": {
+    "steps": [
+      "Find the ambulance in the barn east of the Starlet Motel; use the stairs at the back.",
+      "Use the quad bike to follow it until it stops.",
+      "Destroy the ambulance and leave the area to avoid the police."
+    ],
+    "cautions": {
+      "0": "TIME-SENSITIVE · GTABase says this mission disappears if left until Slam Dunk. Do it promptly."
+    }
+  },
+  "7339": {
+    "steps": [
+      "Return to the motel room regularly and check on Jason as Lucia."
+    ],
+    "cautions": {
+      "0": "LIMITED INTERACTION · Screen Rant recommends checking on Jason before Slam Dunk."
+    }
+  },
+  "7340": {
+    "steps": [
+      "Visit Linda at the motel reception and discuss the room charge."
+    ],
+    "cautions": {
+      "0": "MONEY & NECKLACE · Speak to Linda promptly; guides report that waiting or shopping first can increase the bill."
+    }
+  },
+  "7341": {
+    "steps": [
+      "Buy the supplies needed for the motel room.",
+      "Return to the motel with your purchases."
+    ]
+  },
+  "7342": {
+    "steps": [
+      "Ask around the motel and confront Vicki.",
+      "Visit Delights and track down Dunk.",
+      "Handle the Kolts at the car wash and take Dunk home."
+    ]
+  },
+  "7356": {
+    "steps": [
+      "Visit Gellhorn Outfitters and buy or retrieve a gun."
+    ]
+  },
+  "7343": {
+    "steps": [
+      "Bring a vehicle to Moses.",
+      "Scan the vehicles with WAiNK, collect the Slim Jim and register the new vehicle."
+    ]
+  },
+  "7344": {
+    "steps": [
+      "Visit the salon and change Lucia’s hairstyle."
+    ]
+  },
+  "7345": {
+    "steps": [
+      "Shop for a new outfit for Lucia and show Jason."
+    ]
+  },
+  "7346": {
+    "steps": [
+      "Wait for Dunk’s call about the painkiller supplier."
+    ]
+  },
+  "7350": {
+    "steps": [
+      "Find the 1982 Crawler and deliver it to Moses."
+    ]
+  },
+  "7348": {
+    "steps": [
+      "Earn enough to cover Linda’s motel bill.",
+      "Talk to Linda at reception and pay the outstanding amount."
+    ],
+    "cautions": {
+      "0": "CHECK THE AMOUNT · GTABase reports the bill can increase if you delay.",
+      "1": "NECKLACE · If Linda is holding Lucia’s necklace as collateral, paying gets it back."
+    }
+  },
+  "7349": {
+    "steps": [
+      "Meet Dunk at his trailer and collect Doctor Bill.",
+      "Go to the docks, survive the meeting and take Dunk back."
+    ],
+    "cautions": {
+      "1": "OPTIONAL CASH · Screen Rant says you can loot Dr. Bill after the confrontation for extra cash."
+    }
+  },
+  "7351": {
+    "steps": [
+      "Go to Hank’s Waffles and rob the diner.",
+      "Hit the liquor store and thrift store, then escape the police."
+    ]
+  },
+  "7352": {
+    "steps": [
+      "Meet Lucia in the motel kitchen and buy her a coffee.",
+      "Follow the prompts to spend time with your partner."
+    ]
+  },
+  "7359": {
+    "steps": [
+      "Buy an outfit at the merchandise stall and rent a bike.",
+      "Race a member of Billy’s crew."
+    ]
+  },
+  "7360": {
+    "steps": [
+      "Meet Billy and intercept the armored van.",
+      "Open the rear doors, collect the objective and follow Billy."
+    ]
+  },
+  "7361": {
+    "steps": [
+      "Rob the pawn shop and lose the police.",
+      "Sell the stolen goods at a fence."
+    ]
+  },
+  "7362": {
+    "steps": [
+      "Prepare for the job at Kingpin Bowling.",
+      "Rob the compound and escape."
+    ]
+  },
+  "7363": {
+    "steps": [
+      "Recover Lucia’s personal car from the impound."
+    ]
+  },
+  "7353": {
+    "steps": [
+      "Earn the required $15,000 while finishing the available story missions."
+    ],
+    "cautions": {
+      "0": "BEFORE MOVING ON · Review motel pickups and the outstanding bill before starting Checking Out."
+    }
+  },
+  "7354": {
+    "steps": [
+      "Find a way backstage at Delights and access the safe.",
+      "Escape the bikers, change clothes if you choose, then meet Vicki."
+    ],
+    "cautions": {
+      "0": "OPTIONAL SCENE · Screen Rant reports that helping Mario unlocks an extra performance sequence as Jason."
+    }
+  },
+  "7355": {
+    "steps": [
+      "Return to the motel room and interact with the bathroom door when ready.",
+      "Regroup with Lucia, defend yourselves and follow Jason.",
+      "Ride alongside Jason’s car and use the prompt to jump across.",
+      "Help escape the pursuit into Vice City."
+    ],
+    "cautions": {
+      "0": "POINT OF NO RETURN · Make a separate save and collect anything you want from the Starlet Motel before starting; it stops being your home. Some collectible titles have other copies."
+    }
+  },
+  "7369": {
+    "steps": [
+      "Go to the Jack of Hearts, enter and join Dre’Quan.",
+      "Follow him and continue to the apartment."
+    ]
+  },
+  "7370": {
+    "steps": [
+      "Meet Dre’Quan at the studio and drive to the pickup.",
+      "Choose the product, complete the deal and handle the confrontation.",
+      "Take Dre’Quan to Southside."
+    ]
+  },
+  "7374": {
+    "steps": [
+      "Meet the Heders for dinner and talk to Brian.",
+      "Take the van to the dockyard and locate the SCOOP container.",
+      "Chase the container, lose the police and reach the lockup."
+    ]
+  },
+  "7371": {
+    "steps": [
+      "Take the statue to the antique store in Capri and meet Evelyn and Halifax.",
+      "Decide whether to let Halifax appraise the statue.",
+      "Follow up at the antique store and motel when the next parts appear.",
+      "Go to Maryam’s house, chase Halifax and decide how to deal with him."
+    ],
+    "cautions": {
+      "1": "CHOICE & MISSABLE WATCH · GTABase says Halifax offers his watch only when you first give him the statue. If you decline, you can call him later, but the follow-up expires at the end of Chapter 3.",
+      "2": "FOLLOW-UP · These parts may appear later; check your phone and return when contacted."
+    }
+  },
+  "7372": {
+    "steps": [
+      "Meet Mia in Peacock Bay and explore the house.",
+      "Clear the lawn, remove the mattress from the pool and deal with the alligator.",
+      "Damage the gang’s property and drive Mia to her office."
+    ]
+  },
+  "7400": {
+    "steps": [
+      "Get a vehicle for use in Vice City."
+    ]
+  },
+  "7455": {
+    "steps": [
+      "Visit Tyrone’s apartment and talk to him."
+    ]
+  },
+  "7376": {
+    "steps": [
+      "Visit Charles’s apartment and follow the lead to the camp in La Perle.",
+      "Chase and search Charles."
+    ]
+  },
+  "7377": {
+    "steps": [
+      "Send Lorena the requested money."
+    ]
+  },
+  "7379": {
+    "steps": [
+      "Collect the equipment and enter the chop shop.",
+      "Steal the Schafter V12 and deliver it to Leonida Auto World."
+    ]
+  },
+  "7380": {
+    "steps": [
+      "Send Lorena the additional money."
+    ]
+  },
+  "7381": {
+    "steps": [
+      "Go backstage and find the Dimez.",
+      "Follow Roxy, stop at Peewees and get past Jacki.",
+      "Deal with Kamal and cut the power."
+    ]
+  },
+  "7382": {
+    "steps": [
+      "Drive Boobie around and make the pickups.",
+      "Go to the club, recover the cash bag and return to Boobie.",
+      "Meet Yasmani."
+    ]
+  },
+  "7403": {
+    "steps": [
+      "Plan the order of the jobs and visit Casa de Empeño, Richardson Jewelry and Donovan Banks & Co.",
+      "Sell the stolen jewelry to Yasmani."
+    ]
+  },
+  "7383": {
+    "steps": [
+      "Open the garage and pick up Raul.",
+      "Hold off the police, escape to Rialto Islands and switch vehicles.",
+      "Drop Raul off."
+    ]
+  },
+  "7384": {
+    "steps": [
+      "Catch the first thief and search the bag.",
+      "Follow the second thief and go to Big House Storage."
+    ],
+    "cautions": {
+      "0": "CONDITIONAL CONTENT · Guides describe different paths depending on earlier choices; this mission may not appear in every playthrough."
+    }
+  },
+  "7385": {
+    "steps": [
+      "Follow the boats, catch the metro and confront the Guardia brother.",
+      "Hijack the boat, stop the train and defend the boat."
+    ]
+  },
+  "7386": {
+    "steps": [
+      "Meet the crew and rob the Washington Beach Fleeca.",
+      "Hit the remaining banks, escape and regroup.",
+      "Follow the objective to open the door."
+    ]
+  },
+  "7387": {
+    "steps": [
+      "Enter the garage and install the key cloner.",
+      "Steal the Zorrusso and take it to Randy."
+    ]
+  },
+  "7404": {
+    "steps": [
+      "After Bumper to Bumper, watch for Yago’s message to Jason and the hourglass marker.",
+      "Go promptly to the meet in Salton, talk to Santiago and choose the Freeway Run.",
+      "Rent a car and finish the race."
+    ],
+    "cautions": {
+      "0": "TIME-SENSITIVE · GTABase says the invitation expires. Complete it when the hourglass appears; it is not required for 100%."
+    }
+  },
+  "7389": {
+    "steps": [
+      "Go to Sinfrontera National Bank with Jason.",
+      "Observe the security features and meet Raul and Andrea."
+    ]
+  },
+  "7390": {
+    "steps": [
+      "Drive to Waning Sands and sneak into the house.",
+      "Carry Nicole out and bring her to the planning room."
+    ]
+  },
+  "7391": {
+    "steps": [
+      "Meet the crew in the planning room and review the job.",
+      "Complete the available heist preparation missions."
+    ]
+  },
+  "7392": {
+    "steps": [
+      "Meet Dre’Quan at the Jack of Hearts.",
+      "Get the sneakers, enter the VIP lounge and lift DWNPLY’s keys.",
+      "Find the car and deliver it to the speedshop."
+    ]
+  },
+  "7393": {
+    "steps": [
+      "Meet Brian at Skeeter’s and load the weapons.",
+      "Fight off the IAA, take off and protect the cargo.",
+      "Follow the objective to crash-land the plane."
+    ]
+  },
+  "7394": {
+    "steps": [
+      "After Company Property, go alone as Lucia to meet Andrea in Watson Bay.",
+      "Reach Monty and knock him out.",
+      "After defeating the first enemy, return to the photo room and pick up Monty’s pistol before leaving.",
+      "Fight out with Andrea, drive to Vice City and continue the interrogation.",
+      "Choose how to deal with Monty."
+    ],
+    "cautions": {
+      "2": "MISSABLE WEAPON · Monty’s unique pistol is on the photo-room floor. Collect it before leaving.",
+      "3": "PROFILE CHOICE · GTABase reports a Professional bonus for completing the questions without killing Monty early."
+    }
+  },
+  "7395": {
+    "steps": [
+      "Talk to Nicole at Raul’s compound and take the truck to the house.",
+      "As Jason, enter the set and follow the prompts.",
+      "Find the safe, attach the winch and pull it out.",
+      "Deliver the safe to Felipe, then practice safecracking with Nicole."
+    ],
+    "cautions": {
+      "1": "CHOICE · GTABase says continuing to participate in the shoot can upset Lucia.",
+      "3": "UNIQUE WEAPON · Open the practice safe to collect Gil’s Kalinga .50 and $1,500. GTABase says you can return to practice before the heist."
+    }
+  },
+  "7396": {
+    "steps": [
+      "Meet Dre’Quan in Crosstown and film the music video.",
+      "Escape DWNPLY’s crew and drop off the car."
+    ]
+  },
+  "7375": {
+    "steps": [
+      "Visit the house, follow the kidnappers and search the building.",
+      "Show Terro the properties, deal with Viper and rescue Mia."
+    ]
+  },
+  "7443": {
+    "steps": [
+      "As Lucia, respond when Shayna’s time-limited invitation appears.",
+      "Pick Shayna up and drive to Raph’s house.",
+      "Deal with the gang and split the bag."
+    ],
+    "cautions": {
+      "0": "TIME-SENSITIVE · Respond to the hourglass marker promptly. Guides report it may appear in Chapter 3 or Chapter 4."
+    }
+  },
+  "7398": {
+    "steps": [
+      "Meet Karim, then drive to the garage.",
+      "Visit the east, south and west cell towers to set the charges.",
+      "Get away after completing the setup."
+    ],
+    "cautions": {
+      "1": "HEIST PREP · GTABase notes that the three towers matter for the time available during the heist."
+    }
+  },
+  "7397": {
+    "steps": [
+      "At the apartment, follow the objective to Venture Apartments and ask for Raymond.",
+      "Escape the raid through the window and lose the police."
+    ],
+    "cautions": {
+      "1": "OPTIONAL CASH · Screen Rant reports a red drug bag on a table in the first room; collect it before leaving if you want the extra reward."
+    }
+  },
+  "7399": {
+    "steps": [
+      "Before the briefing, finish preparations and create a separate save.",
+      "Meet Raul, travel to the cell towers and detonate the charges.",
+      "Enter the bank, control the lobby and reach the vault floor.",
+      "Clear the building and roof; as Lucia, crack the vault.",
+      "Follow the escape route, protect the crew and leave on the freeway."
+    ],
+    "cautions": {
+      "0": "CHAPTER TRANSITION · Guides advise finishing Chapter 3 tasks, including the Bayside apartment puzzle, before the heist. The exact cutoff varies by activity.",
+      "3": "PAYOUT · GTABase says to keep Lex conscious until he disables security; practice the safe with Nicole first.",
+      "4": "AFTER THE HEIST · Screen Rant reports a “Hang Out” option before the Chapter 4 transition; do not rely on it for every missable."
+    }
+  },
+  "7407": {
+    "steps": [
+      "Leave the apartment and drive to the Y Hotel.",
+      "Meet Valentina, locate room 701 and explore the suite.",
+      "Join your partner on the balcony."
+    ]
+  },
+  "7408": {
+    "steps": [
+      "Follow the flashback sequence.",
+      "Check on Tomas, comfort him and complete the dance interaction."
+    ]
+  },
+  "7409": {
+    "steps": [
+      "After Another Life, join Lucia on the suite’s balcony and agree to visit the pool.",
+      "Order her a cocktail, meet Eddie, then return to Lucia.",
+      "Spend time together and follow Lucia to the beach."
+    ],
+    "cautions": {
+      "0": "MISSABLE ENCOUNTER · GTABase identifies this as a time-sensitive optional activity. Speak to Lucia before leaving the suite."
+    }
+  },
+  "7442": {
+    "steps": [
+      "After meeting Eddie at the pool, watch for his party invitation.",
+      "Go alone to Heathcliff Heights and meet Eddie at the elevator.",
+      "Consider the rooftop choice and follow the escape objective."
+    ],
+    "cautions": {
+      "0": "TIME-SENSITIVE · GTABase labels the party missable; attend promptly if you want to see it.",
+      "2": "MONEY CHOICE · GTABase reports that paying Eddie costs $50,000 for an NFT; declining offers a way out."
+    }
+  },
+  "7410": {
+    "steps": [
+      "Talk to Santino and meet the salesman.",
+      "Choose the two cars, then race back to the Y Hotel."
+    ],
+    "cautions": {
+      "1": "CHOICE · This is an opportunity to select free personal vehicles. Choose before leaving the dealership."
+    }
+  },
+  "7411": {
+    "steps": [
+      "Go to Abe’s office, meet Sandy and speak with Abe.",
+      "Follow the later objective to pay his fee."
+    ]
+  },
+  "7413": {
+    "steps": [
+      "Pick up Andrés and make the requested detour.",
+      "Join the party; when the attack begins, work through the stairwell and chase Andrés.",
+      "Clear the party floor, board the helicopter and reach the helipad."
+    ],
+    "cautions": {
+      "2": "OPTIONAL FOLLOW-UP · After this mission, watch for Andrea’s message about Felipe; GTABase says Bad Driver! expires when Power Play starts."
+    }
+  },
+  "7456": {
+    "steps": [
+      "Collect the hard drive and meet Raul on the houseboat.",
+      "Go to Ajax Gym, search Raina’s bag and work out undercover.",
+      "Trap Nate, follow the bodybuilders and head to the roof."
+    ]
+  },
+  "7412": {
+    "steps": [
+      "Go to the Courtyard Bar with your partner and buy a drink."
+    ],
+    "cautions": {
+      "0": "OPTIONAL SCENE · Some guides recommend doing this early; its exact permanent cutoff is not confirmed."
+    }
+  },
+  "7415": {
+    "steps": [
+      "Meet Dre’Quan in Tequesta and photograph the Dimez.",
+      "Chase Dre’Quan’s car and help him."
+    ]
+  },
+  "7441": {
+    "steps": [
+      "After Party Hard, follow Andrea’s lead to find Felipe in Millport.",
+      "Chase and question him, then decide whether to spare him."
+    ],
+    "cautions": {
+      "0": "MISSABLE MISSION · GTABase says this becomes unavailable once Power Play starts.",
+      "1": "CHOICE · GTABase says sparing Felipe unlocks his later vehicle gift; the other choice pays cash."
+    }
+  },
+  "7416": {
+    "steps": [
+      "Go to the planning room and find Nate at Ajax Gym.",
+      "Train with Nate, get into shape and meet Jason and Raul."
+    ]
+  },
+  "7417": {
+    "steps": [
+      "Switch to Lucia and head to the gym’s Trauma floor.",
+      "Change at the locker, work out with the bodybuilders and leave the gym."
+    ]
+  },
+  "7424": {
+    "steps": [
+      "Go to the airport, ride with Omar and hook up the baggage tug.",
+      "Load the bags, plant the bug and complete the job objective."
+    ]
+  },
+  "7418": {
+    "steps": [
+      "Meet Dre’Quan at the store and speak to the Crowex dealer.",
+      "Fight your way out and visit Nola to choose Jason’s outfit.",
+      "Continue to the meeting with Royce Jones."
+    ],
+    "cautions": {
+      "1": "OUTFIT CHOICE · Screen Rant says Jason keeps one of the two Nola outfits. Pick the one you want before the choice expires."
+    }
+  },
+  "7420": {
+    "steps": [
+      "Call Nate and help with the Synthol deal.",
+      "Protect him, pursue his car and take the car back.",
+      "Escape the area."
+    ]
+  },
+  "7421": {
+    "steps": [
+      "Talk to Francisco, change and get into Cisco’s car.",
+      "Wait for the Coochie Camper, stop it and retrieve the money.",
+      "Drive back."
+    ]
+  },
+  "7422": {
+    "steps": [
+      "Meet Andrea and go to the Velvet Palm Motel.",
+      "Follow Jason’s appointment and photograph the required evidence.",
+      "Regroup and talk to Nate."
+    ]
+  },
+  "7425": {
+    "steps": [
+      "Go to Andrés’ house and accompany him to the club.",
+      "Find Andrés and collect the drugs when the party moves upstairs.",
+      "Protect Andrés, escape in the car and reach the helipad.",
+      "Defend the helicopter."
+    ]
+  },
+  "7427": {
+    "steps": [
+      "Meet Dre’Quan at the Jack of Hearts and enter Dante’s mansion.",
+      "Obtain the key card, reach the elevator and open the hidden room.",
+      "Copy the evidence, fight your way out and escape by boat."
+    ]
+  },
+  "7428": {
+    "steps": [
+      "Meet Kordell and enter the target building as Jason.",
+      "Find the plans and photograph the back of the whiteboard.",
+      "As Lucia, block traffic, cover the crew and escape.",
+      "Steal a car and lose the police."
+    ],
+    "cautions": {
+      "0": "BEFORE STARTING · GTABase says the optional Bad Driver! mission becomes unavailable at Power Play. Complete it first if it is offered."
+    }
+  },
+  "7429": {
+    "steps": [
+      "Meet Andrés and drive to the exchange.",
+      "Locate Rafa and help him.",
+      "Protect Andrés, escape with Rafa and pursue the kidnappers.",
+      "Save Rafa and resolve the confrontation with Gustavo."
+    ]
+  },
+  "7430": {
+    "steps": [
+      "Meet Dre’Quan at the club, test the lights and choose the VIP tables.",
+      "Check on the guests, meet Dre’Quan and escort the arriving group.",
+      "Deal with DWNPLY and his crew, then watch the performance.",
+      "If you want the unique pistol, agree to stay and search the storage rooms behind the DJ booth."
+    ],
+    "cautions": {
+      "3": "MISSABLE WEAPON · Screen Rant says DWNPLY’s K17 can be picked up only if you choose to stay and search the storage area."
+    }
+  },
+  "7431": {
+    "steps": [
+      "Meet Karim and find the bodybuilders at The Calique.",
+      "Listen in, follow their car and enter Omar’s apartment.",
+      "Place the cameras, watch the interrogation and recover the drone.",
+      "Deal with the hard drive and drop Lucia off."
+    ]
+  },
+  "7432": {
+    "steps": [
+      "Meet Andrea and deliver the food at the airport.",
+      "Hack the reception computer and trigger the fire alarm.",
+      "Access the security database and leave the airport."
+    ]
+  },
+  "7433": {
+    "steps": [
+      "Meet Kordell at Ajax Gym and go to the warehouse.",
+      "Win the cage fight, drive to Riverbank and follow Kordell into the bar."
+    ]
+  },
+  "7434": {
+    "steps": [
+      "Obtain a plane and a Simple Catering truck.",
+      "Deliver the truck and bag the fake cash."
+    ]
+  },
+  "7436": {
+    "steps": [
+      "Follow Nate through the airport while the other team reaches the cargo terminal.",
+      "Deal with Janice, follow the vault manager and access the network terminal.",
+      "Open the vault, conceal Omar and load the plane.",
+      "Fight through the police, pursue the plane and truck, and resolve the confrontation.",
+      "As Jason, collect Francisco’s LMG near the crashed truck before joining Andrea in the van.",
+      "Defend Andrea, board the van and complete the landing sequence."
+    ],
+    "cautions": {
+      "0": "BEFORE THE HEIST · Complete the setup jobs and any gym activity you want beforehand.",
+      "4": "MISSABLE WEAPON · Pick up Francisco’s LMG 6 near the crashed truck before leaving with Andrea."
+    }
+  },
+  "7437": {
+    "steps": [
+      "Wait for Raul and respond to the other call when it arrives.",
+      "Use the free time to address available outstanding tasks."
+    ]
+  },
+  "7444": {
+    "steps": [
+      "Wait at the café and follow the security van.",
+      "Follow the guard into the bank, enter the vault and collect the marked bills.",
+      "Lose the police and sell the haul to Yasmani."
+    ]
+  },
+  "7439": {
+    "steps": [
+      "Speak to Valentina and return her call.",
+      "Before collecting the note at the Y Hotel desk, make a separate save and finish Chapter 4 activities you want.",
+      "Go to the marina and follow the objectives to escape."
+    ],
+    "cautions": {
+      "1": "POINT OF NO RETURN · Screen Rant identifies the Y Hotel front-desk note as the Chapter 4 transition; earlier missables can have earlier deadlines."
+    }
+  },
+  "7440": {
+    "steps": [
+      "Go to the Aqua Stadium and find Andrea.",
+      "Visit Big House Storage and meet Mattia’s contact.",
+      "Complete the penthouse test and follow Giorgio and Dardan."
+    ]
+  },
+  "7445": {
+    "steps": [
+      "Get changed and meet Giorgio.",
+      "Survey the Coast Guard base, fly to the bridge and meet Kevin.",
+      "Board the boat, enter the base and reach the hangar roof.",
+      "Open the doors, hold off the military and defend the helicopter."
+    ]
+  },
+  "7446": {
+    "steps": [
+      "Meet Giorgio and follow him to his office."
+    ]
+  },
+  "7448": {
+    "steps": [
+      "Board the ship and take the elevator to the top deck.",
+      "Find Rocco, give him the drugged biscuit and reach the landing zone."
+    ]
+  },
+  "7447": {
+    "steps": [
+      "Follow Mattia, take the key fob and find a car.",
+      "Get Mattia to the hospital and continue following the objective."
+    ]
+  },
+  "7449": {
+    "steps": [
+      "Meet Vinny and rig the bridge pier.",
+      "Clear the cargo ship, follow Rocco and plant the remaining explosives.",
+      "Leave the ship, raise the bridge and enter the Coast Guard offices.",
+      "Cover the team, defend the cargo, attach the winch and protect the helicopter.",
+      "Leave the penthouse after the sequence."
+    ]
+  },
+  "7450": {
+    "steps": [
+      "Meet Abe at his office."
+    ]
+  },
+  "7451": {
+    "steps": [
+      "Finish the side activities you care about before accepting Abe’s offer.",
+      "Make a separate manual save, then meet Abe when you are ready for the finale.",
+      "Return to the penthouse and follow the story sequence."
+    ],
+    "cautions": {
+      "1": "FINALE POINT OF NO RETURN · GTABase says signing the deal advances to the finale. Keep a separate manual save if you want to revisit choices."
+    }
+  },
+  "7453": {
+    "steps": [
+      "Follow the opening penthouse and drop-off objectives.",
+      "Navigate the ambush and precinct sequences.",
+      "Reach the warehouse and reunite with your partner.",
+      "Resolve the confrontation and make your choice."
+    ],
+    "cautions": {
+      "0": "ENDING SPOILERS AHEAD · This mission leads into the finale. GTABase recommends a manual save before accepting Abe’s deal.",
+      "3": "ENDING CHOICE · The decision affects the ending. Open the source only if you want full spoilers."
+    }
+  },
+  "7454": {
+    "steps": [
+      "Prepare at Brian’s marina and follow the high-rise objectives.",
+      "Reach the penthouse and retrieve the hard drive.",
+      "Follow the escape and rescue objectives, then head toward the airfield.",
+      "Continue through the final bridge sequence and ending."
+    ],
+    "cautions": {
+      "0": "FINALE · The mission follows Protective Custody; consult the source for detailed ending conditions only if you want spoilers."
+    }
+  }
+}

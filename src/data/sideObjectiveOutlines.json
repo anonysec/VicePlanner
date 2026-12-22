@@ -1,0 +1,662 @@
+{
+  "7357": {
+    "unlockExcerpt": "Reading one of Kyle's flyers, for example on the wall outside the Starlet Motel reception",
+    "objectives": [
+      "Read Kyle's Flyer",
+      "Check Out McKittrick Farm",
+      "Crop Dust over Kyle",
+      "Land and Speak to Kyle"
+    ]
+  },
+  "7358": {
+    "unlockExcerpt": "Completing Check Out McKittrick Farm and waiting about a day for Kyle's text message",
+    "objectives": [
+      "Enter the Compound",
+      "Inspect the Chemicals",
+      "Deliver the Van to Kyle"
+    ]
+  },
+  "7402": {
+    "unlockExcerpt": "Completing Collect Chemicals for Kyle and waiting for Kyle's text. The delay is long and can last until about halfway through Chapter 3",
+    "objectives": [
+      "Head Back to McKittrick Farm",
+      "Search for Kyle"
+    ]
+  },
+  "7364": {
+    "unlockExcerpt": "A text message from Bret Vogel, which Jason receives some time after Coffee Break. It's Jason-only, and he has to go without Lucia",
+    "objectives": [
+      "Meet Bret",
+      "Drive to the Hunting Spot",
+      "Track and Study the Deer",
+      "Take Out the Deer",
+      "Drop the Deer in the Processing Area"
+    ]
+  },
+  "7462": {
+    "unlockExcerpt": "Completing Veteran Hunted as Jason in Chapter 2, then following Bret's texts",
+    "objectives": [
+      "Unlock Bret's Target Decks",
+      "How to Hunt for Bret",
+      "Deck 1: Adrenal Glands and Venison",
+      "Deck 2: Hog Endocrine Glands",
+      "Deck 3: Cane Toad Venom Glands",
+      "Deck 4: Rattlesnake Venom and an Armadillo Shell",
+      "Deck 5: Black Fur and Predator Glands",
+      "Deck 6: Crocodile Meat and Cottonmouth Glands",
+      "Deck 7: White Fur and Feathers",
+      "Deck 8: Boar Meat and Bear Meat",
+      "Deck 9: Turtle Shells and Iguana Genes",
+      "Deck 10: Musk Glands and Gator Skin",
+      "Deck 11: Iguana Glands and Turtle Meat",
+      "Deck 12: Rare Pelts and Rarer Glands",
+      "Deck 13: Snapmatic Panther",
+      "Deck 14: Snapmatic Coyote",
+      "Deck 15: Snapmatic White Fox",
+      "Rewards and Trophies"
+    ]
+  },
+  "8495": {
+    "unlockExcerpt": "Completing Veteran Hunted as Jason in Chapter 2, then waiting for Bret's texts",
+    "objectives": [
+      "Unlock the Snapmatic Animals",
+      "How to Hunt the Snapmatic Animals",
+      "Snapmatic Buck",
+      "Snapmatic Black Bear",
+      "Snapmatic Crocodile",
+      "Snapmatic Golf Course Alligator",
+      "Snapmatic Wild Boar",
+      "Snapmatic Swamp Alligator",
+      "Snapmatic Panther (Deck 13)",
+      "Snapmatic Coyote (Deck 14)",
+      "Snapmatic White Fox (Deck 15)",
+      "Two Bonus Animals Without a Clue",
+      "Snapmatic Animals Rewards"
+    ]
+  },
+  "7461": {
+    "unlockExcerpt": "Completing the Chapter 2 main mission Daily Driver and waiting for Moses to send you the first vehicle",
+    "objectives": [
+      "How Moses' Jobs Work",
+      "1. Declasse Yosemite 1500",
+      "2. Karin Futo '85",
+      "3. Annis Hellion '95",
+      "4. BF Bandito '77",
+      "5. Declasse Vamos '74",
+      "6. Western Nightblade",
+      "What's Next"
+    ]
+  },
+  "7715": {
+    "unlockExcerpt": "Delivering every vehicle on the list in Steal Vehicles for Moses, after which Moses texts you about a gift waiting at his shop in Port Gellhorn",
+    "objectives": [
+      "Read Moses' Text",
+      "Open the Small Garage"
+    ]
+  },
+  "8311": {
+    "unlockExcerpt": "Inspecting one of the Missing Persons posters around Port Gellhorn, such as the one in the Starlet Motel office",
+    "objectives": [
+      "Find a Missing Persons Poster",
+      "Get Into the Abandoned Warehouse",
+      "Inspect the Trophy Room",
+      "Junkyard Photo",
+      "Trailer Park Photo",
+      "Tree Photo"
+    ]
+  },
+  "8314": {
+    "unlockExcerpt": "Completing Gellhorn's Missing Tourists, then going back alone to the trophy room in the abandoned warehouse across the street from Moses' shop",
+    "objectives": [
+      "Go Back to the Trophy Room Alone",
+      "Meet the Tip Line Caller",
+      "Get to the Mine",
+      "Free Your Partner",
+      "Hunt Down the Kidnapper",
+      "Get Out of the Mine"
+    ]
+  },
+  "8317": {
+    "unlockExcerpt": "Finding the glitching abandoned car in Kelly County at night, after 10 PM, from Chapter 2 onwards",
+    "objectives": [
+      "Find the Abandoned Car",
+      "Follow the Trail of Clothes",
+      "Help the Woman",
+      "Return to the Car",
+      "Go to Sleep",
+      "Cross the Egg Room",
+      "Look at the Globe",
+      "Open the Keypad Door",
+      "Solve the Light Panel",
+      "The Three Doors",
+      "Find the Mysterious Location",
+      "Get Inside",
+      "Reach the Control Room",
+      "Solve the Panel Again",
+      "Get Out of the Facility"
+    ]
+  },
+  "8346": {
+    "unlockExcerpt": "Visiting the Circles of Hell house in northern Port Gellhorn late at night, when its garage is open",
+    "objectives": [
+      "Find the Circles of Hell House",
+      "Hang Out With Dave and Beelzebub",
+      "Join the Ritual",
+      "Fight Through the Demons",
+      "Defeat Satan",
+      "Collect Your Rewards"
+    ]
+  },
+  "8350": {
+    "unlockExcerpt": "Going to Hyde Island in north Lummox County, or helping a woman load a couch into her truck in Vice City",
+    "objectives": [
+      "Get Taken to Hyde Island",
+      "Survive the Game",
+      "Take Down the Dog",
+      "Defeat the Hunter",
+      "Escape From the Boathouse"
+    ]
+  },
+  "8361": {
+    "unlockExcerpt": "Eating the mysterious package in the orange shipping container on the southeast shore of Lake Tallaloko, north of Millport",
+    "objectives": [
+      "Find the Mysterious Package",
+      "Pull the Lever",
+      "Through the Logs and the Pink Hallway",
+      "Climb the Floating Containers",
+      "Swim Through the Flooded Tunnel",
+      "Escape the Trip"
+    ]
+  },
+  "8369": {
+    "unlockExcerpt": "Getting an aura reading from Scarlet Sun at her roadside stand (usually in Grayson, but she can set up in other spots too), then waiting a few in-game days for her text",
+    "objectives": [
+      "Find Scarlet Sun",
+      "Get Your First Aura Reading",
+      "Wait for Her Text",
+      "Sit on the Chair"
+    ]
+  },
+  "6917": {
+    "unlockExcerpt": "Owning the Ultimate Edition, completing Thrillbillies and picking up Wyman's Dominator Buggy",
+    "objectives": [
+      "How Wyman's Classic Car Collection Works",
+      "Scan 1: Trailer Park",
+      "Scan 2: Gellhorn Avenue",
+      "Scan 3: Behind Dirt Merchants",
+      "Scan 1: Key Lento",
+      "Scan 2: Southwind",
+      "Scan 3: Shoeless Keys",
+      "Scan 1: Farmhouse Garage",
+      "Scan 2: Ambrosia",
+      "Scan 3: Thrillbilly Mud Club",
+      "Scan 4: Broken Bridge",
+      "Scan 1: Salton, Vice City",
+      "Scan 2: Casanova Island",
+      "Scan 3: Wild Hog Point",
+      "Scan 4: Watson Bay",
+      "Scan 5: Capri"
+    ]
+  },
+  "7373": {
+    "unlockExcerpt": "Completing Dealer's Choice and waiting a few minutes for a text message from Manuel",
+    "objectives": [
+      "Get Manuel's Message",
+      "Select a Vehicle",
+      "Finish the Race"
+    ]
+  },
+  "7401": {
+    "unlockExcerpt": "Completing Join a Street Race and waiting a few in-game days until it appears in Little Cuba. If it shows a lock icon, Yago isn't available yet: sleep at your apartment and try again in the…",
+    "objectives": [
+      "Meet Yago in Little Cuba",
+      "Upgrade the Car",
+      "Join the Race Crew",
+      "Finish the Race",
+      "Lose the Cops and Meet Up"
+    ]
+  },
+  "7406": {
+    "unlockExcerpt": "Completing Bumper to Bumper and Race Against Yago, then waiting a few in-game days for Yago's message. Start it at the back door of the El Rincon Notorio restaurant in Little Cuba",
+    "objectives": [
+      "Drive to the Deal",
+      "Follow Yago and Manuel",
+      "Grab the Bag and Fight Your Way Out",
+      "Chase After Yago",
+      "After the Mission"
+    ]
+  },
+  "7405": {
+    "unlockExcerpt": "Completing Twist Wrist, Smash, Grab and waiting for Billy to get in touch during Chapter 3. It can take a long time, usually until around Credit Check and Steal the Zorrusso for Randy. It…",
+    "objectives": [
+      "Meet Billy Behind the Malibu",
+      "Ride Through the Mall",
+      "Rob the Jewelry Store",
+      "Escape the Police",
+      "Get in the Van"
+    ]
+  },
+  "7463": {
+    "unlockExcerpt": "Completing Mall Rats and waiting a few in-game days for a call from Billy and a text from Wyman. Reply to Wyman to get the mission marked",
+    "objectives": [
+      "Get Into the Ambrosia Police Impound",
+      "Steal the Police Impaler",
+      "Lose the Cops",
+      "Drop Off the Impaler"
+    ]
+  },
+  "7464": {
+    "unlockExcerpt": "Completing The Impaler and waiting a few in-game days for Billy's text. It's marked at the Thrillbilly Mud Club",
+    "objectives": [
+      "Meet the Crew at the Mud Club",
+      "Follow Billy to the Raceway",
+      "Loot the Raceway Safe",
+      "Protect Billy",
+      "Reach the Sugar Factory",
+      "Escape and Split the Cash"
+    ]
+  },
+  "7465": {
+    "unlockExcerpt": "A call from Andy while playing as Lucia in Chapter 3, usually after Mami Knows Best and Car Service. She then texts you her new address",
+    "objectives": [
+      "Visit Andy's New House",
+      "Part 1: Open the Welcome Kit",
+      "Part 2: Photo and Market Stall",
+      "Part 3: The Ambrosia Delivery",
+      "Leave the Package in the Garage"
+    ]
+  },
+  "7466": {
+    "unlockExcerpt": "Completing Climbing the Cellerichain and waiting for Andy's call while playing as Lucia",
+    "objectives": [
+      "Wait for Andy's Call",
+      "Send the $5,000 Fee"
+    ]
+  },
+  "7467": {
+    "unlockExcerpt": "Completing Pay the Cellerica Fee and waiting for Andy's text while playing as Lucia. It's marked in Belville",
+    "objectives": [
+      "Meet Andy at the Campus",
+      "Tour the Compound",
+      "Change and Join the Initiation",
+      "Visit Cecilia's Mansion",
+      "Return to Andy"
+    ]
+  },
+  "7468": {
+    "unlockExcerpt": "Completing Peach! and playing as Lucia until Cecilia gets in touch, which can take a while",
+    "objectives": [
+      "Find the Van",
+      "Deliver the Van to the Warehouse"
+    ]
+  },
+  "7469": {
+    "unlockExcerpt": "Completing Read the Label and playing as Lucia until Cecilia asks you to come to the warehouse in Belville",
+    "objectives": [
+      "Follow Felix Through the Warehouse",
+      "Enter the Room Upstairs",
+      "Escape the Warehouse",
+      "Confront Cecilia",
+      "Wrap Up the Strand"
+    ]
+  },
+  "7470": {
+    "unlockExcerpt": "Completing Yasmani's Jewelry Jobs and the Chapter 3 mission Credit Check, then waiting for Yasmani to get in touch",
+    "objectives": [
+      "Unlock the ATM Jobs",
+      "Get a Tow Truck or a Winch",
+      "Go to the Marked ATMs",
+      "Rip Out the ATM",
+      "Get Away and Sell the Cash"
+    ]
+  },
+  "7471": {
+    "unlockExcerpt": "Completing Yasmani's Jewelry Jobs and Credit Check, then buying the $1,000 tip at Yasmani's shop in Little Cuba",
+    "objectives": [
+      "Buy the Tip From Yasmani",
+      "Rob the Counter",
+      "Crack the Safe",
+      "Lose the Cops and Hit the Second Store",
+      "Sell the Marked Bills",
+      "What's Next"
+    ]
+  },
+  "8360": {
+    "unlockExcerpt": "Completing Yasmani's Payday Loans Jobs at least once, then asking Yasmani for a new tip at his shop in Little Cuba",
+    "objectives": [
+      "Get the Tip from Yasmani",
+      "Find the Gold Blammer",
+      "Sell the Gold Blammer"
+    ]
+  },
+  "7472": {
+    "unlockExcerpt": "Completing That's Where the Money Is…, then paying Yasmani $10,000 for a security van tip",
+    "objectives": [
+      "Unlock the Security Van Tips",
+      "Find the Security Van",
+      "Tail the Van to the Bank",
+      "Follow the Guard Into the Vault",
+      "Rob the Vault",
+      "Escape and Sell the Cash"
+    ]
+  },
+  "7473": {
+    "unlockExcerpt": "Completing the Chapter 3 mission Clonin' Keys, Makin' Gs and delivering the Zorrusso to Randy",
+    "objectives": [
+      "How Randy's Wish List Works",
+      "Pegassi Vitello",
+      "Pegassi Infernus '96",
+      "Ascot Paragon",
+      "Piccia Furia",
+      "Pegassi Tempesta",
+      "Bravado Gauntlet Hellfire",
+      "Bravado Banshee",
+      "Grotti Itali RSX",
+      "Buckingham Windsor Drop",
+      "Pegassi Toros",
+      "Ocelot Jugular",
+      "Pfister Growler",
+      "Gallivanter Baller ST-D",
+      "Benefactor Dubsta",
+      "Buckingham Jubilee"
+    ]
+  },
+  "8336": {
+    "unlockExcerpt": "Delivering about five cars from Randy's Wish List and waiting for Randy to get in touch",
+    "objectives": [
+      "Go to Leaf Links",
+      "Find the Key",
+      "Deliver the Mamba GT"
+    ]
+  },
+  "8337": {
+    "unlockExcerpt": "Delivering every car on Randy's Wish List and completing Dale Mamba, then waiting about a day for Randy's call",
+    "objectives": [
+      "Go to Dalton Island",
+      "Find the Thrax",
+      "Steal the Thrax",
+      "Escape to the Ferry",
+      "Deliver the Thrax"
+    ]
+  },
+  "8338": {
+    "unlockExcerpt": "Completing Randy's Wish List, Dale Mamba and Mansion Thrax, then waiting for Randy to get in touch",
+    "objectives": [
+      "Meet Randy at the Showroom",
+      "Get in One of the Cars",
+      "Follow Randy",
+      "Defend the Cars",
+      "Reach the Port"
+    ]
+  },
+  "8339": {
+    "unlockExcerpt": "Completing Delivery Day and waiting for Randy's call about a reward",
+    "objectives": [
+      "Get Randy's Call",
+      "Collect the Tempesta"
+    ]
+  },
+  "8344": {
+    "unlockExcerpt": "Getting arrested by the crooked Capri police at the Beacon Circle pavilion, or surrendering to them with a 1- or 2-star wanted level",
+    "objectives": [
+      "Get Arrested by the Capri Police",
+      "Break Out of the Cage",
+      "Get Your Gear Back",
+      "Take Out the Crooked Cops",
+      "Free the Prisoners and Escape"
+    ]
+  },
+  "7474": {
+    "unlockExcerpt": "Completing the Chapter 3 story mission Here, Kitty Kitty. The first lab is assigned right after",
+    "objectives": [
+      "How Kitty Litter Labs Work",
+      "Story Lab",
+      "Balsero",
+      "Central Rockridge",
+      "Crosstown",
+      "Decor District",
+      "Little Cuba",
+      "Salton",
+      "Tequesta",
+      "Vice-Dale",
+      "Next Step"
+    ]
+  },
+  "7475": {
+    "unlockExcerpt": "Destroying enough Kitty Litter labs during Take Out Kitty Litter. It starts at a diner outside Grayson, in Lummox County",
+    "objectives": [
+      "Go to the Motel",
+      "Find the Synthetics Lab",
+      "Get the Key from the Clerk",
+      "Break Into the Lab",
+      "Plant the Explosives",
+      "Chase Rocky",
+      "Regroup with Tyrone"
+    ]
+  },
+  "8419": {
+    "unlockExcerpt": "Completing Spin On This: for clearing out the Kitty Litter operation, Tyrone has something for you at his place",
+    "objectives": [
+      "Head to Tyrone's Place",
+      "Collect the Gift"
+    ]
+  },
+  "8420": {
+    "unlockExcerpt": "Completing Tyrone's missions and Collect Tyrone's Gift, after which Tyrone shares some leads on where to steal narcotics around Vice City",
+    "objectives": [
+      "Get the Tips From Tyrone",
+      "1. Steal the Acid",
+      "2. Steal the Ecstasy",
+      "3. Steal the Anabolics",
+      "4. Steal the Cocaine",
+      "5. Call Help to Fence"
+    ]
+  },
+  "7476": {
+    "unlockExcerpt": "",
+    "objectives": [
+      "Get the Tips From Dunk",
+      "1. Scattered Pines",
+      "2. Lost Vista",
+      "3. Sell the Narcotics at Dunk's Trailer",
+      "4. 247 Gas Station",
+      "5. Starlet Motel"
+    ]
+  },
+  "8279": {
+    "unlockExcerpt": "Talking to the Dodos Rising protesters by the freeway in south VCIA, then waiting for Noah's message",
+    "objectives": [
+      "Find the Protest Near the VCIA",
+      "Meet Noah at the Boat",
+      "Photograph the Monkeys",
+      "Photograph the Chimps",
+      "Free the Chimp",
+      "Back to the Boat"
+    ]
+  },
+  "8278": {
+    "unlockExcerpt": "Meeting the Dodos Rising protesters outside the Vice City Oceanarium on Catalan Key, then waiting for Rosebud's message",
+    "objectives": [
+      "Find the Protest at the Oceanarium",
+      "Meet Rosebud",
+      "Sneak Into the Oceanarium",
+      "Recover the Crystal",
+      "Reach the Orca",
+      "Drive the Orca to the Sea",
+      "Lose the Police"
+    ]
+  },
+  "8280": {
+    "unlockExcerpt": "Completing Sisters of the Sea and Bring Out the Chimp, then waiting for Tyler's message",
+    "objectives": [
+      "Meet Tyler in Watson Bay",
+      "Get Into the Fracking Site",
+      "Set Off the Fire Alarm",
+      "Work the Christmas Tree",
+      "Retract the Drill",
+      "Escape the Site"
+    ]
+  },
+  "8281": {
+    "unlockExcerpt": "Completing Twin Flames, then waiting for a message from an unknown number",
+    "objectives": [
+      "Go to Emerald Springs",
+      "Find the Egg",
+      "Steal the Egg",
+      "Hatch the Dodo",
+      "Feed the Dodo",
+      "Get the Dodo Back",
+      "Visit the Vet in Capri",
+      "Reach the Watchtower"
+    ]
+  },
+  "8348": {
+    "unlockExcerpt": "Talking to Jose Bermudez at the Friends of Freedom memorial in Downtown Vice City and asking him what really happened",
+    "objectives": [
+      "Meet Jose Bermudez",
+      "Search Jose's Apartment",
+      "Open the Bunker on Sharktooth Island",
+      "Crack the Safe",
+      "Find the Hatch in Big Pine",
+      "Explore the IAA Black Site",
+      "Claim the Tank and the Rifle"
+    ]
+  },
+  "8349": {
+    "unlockExcerpt": "Completing President Russo's Bunkers, then pressing the new button in the control room of the Big Pine bunker",
+    "objectives": [
+      "Start the Brainwashing Program",
+      "Loop 1: The First Phone Call",
+      "Loop 2: The Survivors",
+      "Loop 3: The Control Room",
+      "Loop 4: The Lab",
+      "Loop 5: Break the Cycle"
+    ]
+  },
+  "8351": {
+    "unlockExcerpt": "Clearing at least three of Kenton's dive sites and seeing Check in with Kenton, then waiting for Kenton's call in Chapter 3",
+    "objectives": [
+      "Get Kenton's Call",
+      "Head Out to Sea",
+      "Board the Ship and Suit Up",
+      "Find the Sunken Plane",
+      "Recover the Crates",
+      "Get Back on Board",
+      "Find Cargo Bay D",
+      "Rescue Kenton and Escape"
+    ]
+  },
+  "8352": {
+    "unlockExcerpt": "Finding the fox furry cornered by the police on Miramar Drive in Crosstown at night, from Chapter 3 onwards, and offering him a ride",
+    "objectives": [
+      "Find the Fox Cornered by the Police",
+      "Offer Chase a Ride",
+      "Lose the Police at the Garage",
+      "Drive the Furries Home",
+      "Choose Your Reward"
+    ]
+  },
+  "8310": {
+    "unlockExcerpt": "Reading the stunt show poster in the lobby of the Bayside Apartment, then heading to the park at the southern end of Ocean Beach",
+    "objectives": [
+      "Find the Stuntman's Event",
+      "Fix the Gas Canister",
+      "Light the Fuse",
+      "Talk to the AudaCity Engineer"
+    ]
+  },
+  "8318": {
+    "unlockExcerpt": "Completing The Unknown Stuntman and waiting a few in-game days for the AudaCity crew to get back in touch",
+    "objectives": [
+      "Meet the AudaCity Engineer",
+      "Complete the Course",
+      "Reach the x50 Multiplier",
+      "Take the Leap of Faith",
+      "Swim Back to the Engineer"
+    ]
+  },
+  "8319": {
+    "unlockExcerpt": "Completing Trial by Tire and waiting for Papa Audacity to get in touch, then going to Peacock Bay Condominiums with both Jason and Lucia",
+    "objectives": [
+      "Meet Papa Audacity on the Roof",
+      "Steal the Helicopter",
+      "Fly to the Jump Spot",
+      "Skydive Into the Stadium",
+      "Film the Big Jump",
+      "Drive to the Medical Center",
+      "Keep or Sell the Sandking"
+    ]
+  },
+  "8320": {
+    "unlockExcerpt": "Completing Quit Your Job, Sell Your House and waiting for the AudaCity team to send the stunt locations to your phone",
+    "objectives": [
+      "Get the Stunt Locations",
+      "1. Dalton Island Statue",
+      "2. Leonida Power and Light",
+      "3. Ocean Beach Parking",
+      "4. St. Vitus Medical Center",
+      "5. Mastadon Sand Mill",
+      "6. Downtown",
+      "7. VCIA"
+    ]
+  },
+  "8321": {
+    "unlockExcerpt": "Completing all seven AudaCity Stunts, then going to Sundown Airfield in Waning Sands when Papa Audacity gets in touch",
+    "objectives": [
+      "Go to Sundown Airfield",
+      "Fly Around the Landmarks",
+      "Keep the Plane Level Along the Beach",
+      "Parachute Onto the Yacht"
+    ]
+  },
+  "8322": {
+    "unlockExcerpt": "Completing Catching a Whale and waiting about an in-game day for the launch party invitation, then going to Neo Paloma Apartments in Tequesta",
+    "objectives": [
+      "Go to the Launch Party",
+      "Follow the Engineer",
+      "Sell Your DacityCoin at the Top of the Ramp",
+      "Land in the Pool",
+      "Escape From the Party",
+      "Lose the Cops and Call Papa"
+    ]
+  },
+  "7477": {
+    "unlockExcerpt": "A call from Pilot Pete early in Chapter 4, shortly after the story mission Pool Day. Head to Sundown Private Airfield in Leonard County",
+    "objectives": [
+      "Search the Hangar for Pete's Stash",
+      "Get in Pete's Plane",
+      "Drop the Cocaine for the Buyers",
+      "Return the Plane"
+    ]
+  },
+  "7478": {
+    "unlockExcerpt": "Completing The Last Mile: Passing the Torch and waiting about half an in-game day for Pete's text",
+    "objectives": [
+      "Pick Up the Plane",
+      "Land Near the Supplier",
+      "Deliver the Packages",
+      "Return the Plane"
+    ]
+  },
+  "7479": {
+    "unlockExcerpt": "Completing The Last Mile: Backseat Pilot and waiting for Pete to get in touch. It's marked at the same time as Pete's Deliveries: Avery Allen & Co., and the two can be done in either order",
+    "objectives": [
+      "Land at the Supplier's Field",
+      "Deliver All Seven Packages"
+    ]
+  },
+  "7480": {
+    "unlockExcerpt": "Completing The Last Mile: Backseat Pilot and waiting for Pete to get in touch. It's marked at the same time as Pete's Deliveries: Southpoint Airfield, and the two can be done in either order",
+    "objectives": [
+      "Start at the Kelly County Airstrip",
+      "Deliver All Seven Packages"
+    ]
+  },
+  "7481": {
+    "unlockExcerpt": "Completing both Pete's Deliveries missions. A couple of in-game days later Pete sends a message that marks it in Leonard County",
+    "objectives": [
+      "Land Near the Supplier",
+      "Deliver All Seven Packages"
+    ]
+  }
+}
